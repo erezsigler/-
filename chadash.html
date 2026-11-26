@@ -232,6 +232,9 @@
   .n-card .quote{font-weight:700;color:var(--navy);margin-bottom:6px;}
   .n-card .answer{font-size:14.5px;color:var(--ink-soft);}
 
+  .not-card{margin-bottom:22px;}
+  .expect.not svg{stroke:#B07A6E;}
+  .exp-title{margin:0 4px 12px;}
   /* ---------- toolbar / footer ---------- */
   .toolbar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:8px;}
   button.primary, button.secondary{
@@ -309,29 +312,6 @@
         <p>עם איכות פתוחה, סקרנית, שאינה שיפוטית ואינה ביקורתית. מיינדפולנס זה איכות של חמלה ורכות בחקירה של עצמנו ותודעתנו, והתירגולים שעוזרים לנו ליישם זאת.</p>
       </div>
 
-      <div class="paths" role="figure" aria-label="שני מסלולים: טייס אוטומטי לעומת מודעות">
-        <div class="path auto">
-          <span class="path-label">טייס אוטומטי</span>
-          <ol class="flow">
-            <li><span class="step">טריגר</span><span class="arr">←</span></li>
-            <li><span class="step">חוויה סובייקטיבית (רגש, תחושה, מחשבה)</span><span class="arr">←</span></li>
-            <li><span class="step">דחף</span><span class="arr">←</span></li>
-            <li><span class="step">תגובתיות אוטומטית</span><span class="arr">←</span></li>
-            <li><span class="step end">שימוש</span><span class="arr">←</span></li>
-          </ol>
-        </div>
-        <div class="path aware">
-          <span class="path-label">מודעות</span>
-          <ol class="flow">
-            <li><span class="step">טריגר</span><span class="arr">←</span></li>
-            <li><span class="step">חוויה סובייקטיבית (רגש, תחושה, מחשבה)</span><span class="arr">←</span></li>
-            <li><span class="step">דחף</span><span class="arr">←</span></li>
-            <li><span class="step key">עצירה ושימת לב</span><span class="arr">←</span></li>
-            <li><span class="step key">היענות מודעת</span><span class="arr">←</span></li>
-          </ol>
-        </div>
-      </div>
-      <p class="caption">הדחף לא נעלם, אבל נפתח רווח קטן שבו אפשר לבחור.</p>
 
       <p class="sub-title">מה התוכנית יכולה לתת לכם</p>
       <ul class="benefits">
@@ -385,33 +365,13 @@
     </div>
   </section>
 
-  <!-- ===== 3 מרחב ערנות ===== -->
-  <section id="s-eranut">
-    <div class="section-head">
-      <span class="icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><path d="M4 12h3"/><path d="M17 12h3"/><path d="M7 12a5 5 0 0 1 10 0"/><path d="M7 12a5 5 0 0 0 10 0"/></svg>
-      </span>
-      <div><span class="kicker">3</span><h2>כלי אחד הביתה: מרחב ערנות</h2></div>
-    </div>
-    <div class="eranut">
-      <p class="intro">תרגיל קצר שאפשר לעשות כמעט בכל מקום ובכל זמן: במצב מלחיץ, מול דחף, או סתם באמצע היום.</p>
-      <ol>
-        <li><span class="letter">ע</span><div><div class="e-title">עצור</div><div class="e-desc">עצרו לרגע והסיטו את הקשב אל החוויה הפנימית. זהו הצעד הראשון ביציאה מהטייס האוטומטי.</div></div></li>
-        <li><span class="letter">ר</span><div><div class="e-title">ראה בבהירות</div><div class="e-desc">שימו לב לתחושות בגוף, לרגשות ולמחשבות שיש לכם כרגע.</div></div></li>
-        <li><span class="letter">נ</span><div><div class="e-title">נשימה</div><div class="e-desc">אספו את הקשב והביאו אותו אל תחושת הנשימה.</div></div></li>
-        <li><span class="letter">ו</span><div><div class="e-title">והרחבה</div><div class="e-desc">הרחיבו את המודעות שוב לגוף כולו, למחשבות ולרגשות, בעדינות ומתוך קבלה.</div></div></li>
-        <li><span class="letter">ת</span><div><div class="e-title">תגובה מיומנת</div><div class="e-desc">הגיבו במודעות למה שנדרש באמת, ולאיך שתוכלו לטפל בעצמכם בצורה הטובה ביותר.</div></div></li>
-      </ol>
-    </div>
-  </section>
-
   <!-- ===== 4 התרגול שלי ===== -->
   <section id="s-practice">
     <div class="section-head">
       <span class="icon" aria-hidden="true">
         <svg viewBox="0 0 24 24"><path d="M12 20V11"/><path d="M12 11c0-3.5 2.5-6 6-6 0 3.5-2.5 6-6 6z"/><path d="M12 14c0-3-2-5-5-5 0 3 2 5 5 5z"/><path d="M8 20h8"/></svg>
       </span>
-      <div><span class="kicker">4</span><h2>התרגול שלי</h2></div>
+      <div><span class="kicker">3</span><h2>התרגול שלי</h2></div>
     </div>
     <div class="card">
       <p class="lead">מיינדפולנס היא מיומנות, וכמו שריר היא מתחזקת בתרגול. כמה דקות ביום יכולות להביא פירות מתוקים.</p>
@@ -454,8 +414,18 @@
       <span class="icon" aria-hidden="true">
         <svg viewBox="0 0 24 24"><path d="M3 14c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg>
       </span>
-      <div><span class="kicker">5</span><h2>זה נורמלי אם…</h2></div>
+      <div><span class="kicker">4</span><h2>מה זה לא מיינדפולנס, ולמה אפשר לצפות</h2></div>
     </div>
+    <div class="card not-card">
+      <p class="sub-title">מה זה לא מיינדפולנס</p>
+      <ul class="expect not">
+        <li><svg viewBox="0 0 24 24"><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg><span>לא שלווה או רגיעה תמידית, ולא "ראש שקט".</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg><span>לא חוויות יוצאות דופן או תחושות של אושר.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg><span>לא לרוקן את הראש ממחשבות. גם ראש שנודד הוא חלק מהתרגול.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg><span>לא חייבים לשבת בתנוחה מסוימת, או לתרגל רק בתנאים מסוימים.</span></li>
+      </ul>
+    </div>
+    <p class="sub-title exp-title">למה אפשר לצפות</p>
     <div class="normal">
       <div class="n-card"><div class="quote">"המחשבות לא מפסיקות לנדוד."</div><div class="answer">זה מה שהמחשבה עושה. כששמים לב שהיא נדדה, חוזרים בעדינות.</div></div>
       <div class="n-card"><div class="quote">"אני לא מצליח/ה לשבת בשקט."</div><div class="answer">אפשר לחקור בסקרנות איך זה מרגיש, או לתרגל בתנועה.</div></div>

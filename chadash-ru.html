@@ -232,6 +232,9 @@
   .n-card .quote{font-weight:700;color:var(--navy);margin-bottom:6px;}
   .n-card .answer{font-size:14.5px;color:var(--ink-soft);}
 
+  .not-card{margin-bottom:22px;}
+  .expect.not svg{stroke:#B07A6E;}
+  .exp-title{margin:0 4px 12px;}
   /* ---------- toolbar / footer ---------- */
   .toolbar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:8px;}
   button.primary, button.secondary{
@@ -309,29 +312,6 @@
         <p>С открытым, любопытным качеством, без осуждения и без критики. Осознанность — это качество сострадания и мягкости в исследовании себя и своего ума, а также практики, которые помогают нам это воплощать.</p>
       </div>
 
-      <div class="paths" role="figure" aria-label="Два пути: автопилот и осознанность">
-        <div class="path auto">
-          <span class="path-label">Автопилот</span>
-          <ol class="flow">
-            <li><span class="step">Триггер</span><span class="arr">→</span></li>
-            <li><span class="step">Субъективный опыт (чувство, ощущение, мысль)</span><span class="arr">→</span></li>
-            <li><span class="step">Импульс</span><span class="arr">→</span></li>
-            <li><span class="step">Автоматическая реактивность</span><span class="arr">→</span></li>
-            <li><span class="step end">Употребление</span><span class="arr">→</span></li>
-          </ol>
-        </div>
-        <div class="path aware">
-          <span class="path-label">Осознанность</span>
-          <ol class="flow">
-            <li><span class="step">Триггер</span><span class="arr">→</span></li>
-            <li><span class="step">Субъективный опыт (чувство, ощущение, мысль)</span><span class="arr">→</span></li>
-            <li><span class="step">Импульс</span><span class="arr">→</span></li>
-            <li><span class="step key">Остановка и внимание</span><span class="arr">→</span></li>
-            <li><span class="step key">Осознанный отклик</span><span class="arr">→</span></li>
-          </ol>
-        </div>
-      </div>
-      <p class="caption">Импульс не исчезает, но открывается небольшое пространство, в котором можно выбрать.</p>
 
       <p class="sub-title">Что может дать вам программа</p>
       <ul class="benefits">
@@ -385,33 +365,13 @@
     </div>
   </section>
 
-  <!-- ===== 3 מרחב ערנות ===== -->
-  <section id="s-eranut">
-    <div class="section-head">
-      <span class="icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><path d="M4 12h3"/><path d="M17 12h3"/><path d="M7 12a5 5 0 0 1 10 0"/><path d="M7 12a5 5 0 0 0 10 0"/></svg>
-      </span>
-      <div><span class="kicker">3</span><h2>Один инструмент домой: Пространство осознанности</h2></div>
-    </div>
-    <div class="eranut">
-      <p class="intro">Короткое упражнение, которое можно выполнять почти где угодно и когда угодно: в напряжённой ситуации, при импульсе или просто посреди дня.</p>
-      <ol>
-        <li><span class="letter">1</span><div><div class="e-title">Стоп</div><div class="e-desc">Остановитесь на мгновение и переключите внимание на свой внутренний опыт. Это первый шаг к выходу из автопилота.</div></div></li>
-        <li><span class="letter">2</span><div><div class="e-title">Ясное наблюдение</div><div class="e-desc">Замечайте ощущения в теле, чувства и мысли, которые у вас сейчас есть.</div></div></li>
-        <li><span class="letter">3</span><div><div class="e-title">Дыхание</div><div class="e-desc">Соберите внимание и направьте его на ощущение дыхания.</div></div></li>
-        <li><span class="letter">4</span><div><div class="e-title">Расширение</div><div class="e-desc">Снова расширьте осознанность на всё тело, мысли и чувства — мягко, исходя из принятия.</div></div></li>
-        <li><span class="letter">5</span><div><div class="e-title">Умелый отклик</div><div class="e-desc">Реагируйте осознанно, исходя из того, что действительно нужно, и того, как вы можете позаботиться о себе наилучшим образом.</div></div></li>
-      </ol>
-    </div>
-  </section>
-
   <!-- ===== 4 התרגול שלי ===== -->
   <section id="s-practice">
     <div class="section-head">
       <span class="icon" aria-hidden="true">
         <svg viewBox="0 0 24 24"><path d="M12 20V11"/><path d="M12 11c0-3.5 2.5-6 6-6 0 3.5-2.5 6-6 6z"/><path d="M12 14c0-3-2-5-5-5 0 3 2 5 5 5z"/><path d="M8 20h8"/></svg>
       </span>
-      <div><span class="kicker">4</span><h2>Моя практика</h2></div>
+      <div><span class="kicker">3</span><h2>Моя практика</h2></div>
     </div>
     <div class="card">
       <p class="lead">Осознанность — это навык, и, как мышца, он укрепляется практикой. Несколько минут в день могут принести сладкие плоды.</p>
@@ -454,8 +414,18 @@
       <span class="icon" aria-hidden="true">
         <svg viewBox="0 0 24 24"><path d="M3 14c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg>
       </span>
-      <div><span class="kicker">5</span><h2>Это нормально, если…</h2></div>
+      <div><span class="kicker">4</span><h2>Чем осознанность не является, и чего можно ожидать</h2></div>
     </div>
+    <div class="card not-card">
+      <p class="sub-title">Чем осознанность не является</p>
+      <ul class="expect not">
+        <li><svg viewBox="0 0 24 24"><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg><span>Это не постоянное спокойствие или расслабление и не «тихий ум».</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg><span>Это не необычные переживания и не ощущение блаженства.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg><span>Это не опустошение ума от мыслей. Блуждающий ум — тоже часть практики.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M7 7l10 10"/><path d="M17 7L7 17"/></svg><span>Не обязательно сидеть в определённой позе или практиковать только в особых условиях.</span></li>
+      </ul>
+    </div>
+    <p class="sub-title exp-title">Чего можно ожидать</p>
     <div class="normal">
       <div class="n-card"><div class="quote">«Мысли постоянно блуждают».</div><div class="answer">Так устроен ум. Когда замечаете, что он отвлёкся, мягко возвращайтесь.</div></div>
       <div class="n-card"><div class="quote">«Я не могу усидеть на месте».</div><div class="answer">Можно с любопытством исследовать, как это ощущается, или практиковать в движении.</div></div>
