@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Стартовый набор для новых участников | Профилактика рецидива на основе осознанности</title>
+<style>
+  :root{
+    --navy:#1E3A52;
+    --navy-deep:#16293b;
+    --sage:#6E8F72;
+    --sage-light:#E7EEE6;
+    --sage-soft:#F1F5F0;
+    --sand:#F3EEE4;
+    --paper:#FAF8F3;
+    --paper-card:#FFFFFF;
+    --ink:#2B2B27;
+    --ink-soft:#57544c;
+    --line:#E6E0D4;
+    --saved:#4C7A52;
+    --r-lg:18px;
+    --r-md:12px;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Segoe UI", Arial, Helvetica, sans-serif;
+    line-height:1.7;
+    font-size:16px;
+    padding-bottom:60px;
+  }
+  .wrap{max-width:820px;margin:0 auto;padding:0 20px;}
+
+  /* ---------- header ---------- */
+  header.masthead{
+    background:linear-gradient(135deg,var(--navy) 0%,var(--navy-deep) 100%);
+    color:#fff;
+    padding:36px 0 34px;
+    margin-bottom:40px;
+    border-radius:0 0 28px 28px;
+  }
+  header.masthead .wrap{display:flex;flex-direction:column;gap:6px;}
+  .back-link{color:#CFE0D5;font-size:13.5px;text-decoration:none;margin-bottom:6px;width:fit-content;}
+  .back-link:hover{text-decoration:underline;}
+  .eyebrow{font-size:13px;color:#BFD1C6;font-weight:600;}
+  h1.title{margin:2px 0 0;font-size:27px;font-weight:700;line-height:1.35;}
+  .subtitle{color:#CFE0D5;font-size:15px;margin-top:2px;}
+
+  /* ---------- sections ---------- */
+  section{margin-bottom:44px;}
+  .section-head{display:flex;align-items:center;gap:14px;margin-bottom:16px;}
+  .icon{
+    width:46px;height:46px;flex-shrink:0;
+    border-radius:50%;
+    background:var(--sage-light);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .icon svg{width:24px;height:24px;stroke:var(--navy);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+  .section-head .kicker{display:block;font-size:13px;font-weight:600;color:var(--sage);}
+  .section-head h2{margin:0;font-size:21px;color:var(--navy);font-weight:700;line-height:1.3;}
+
+  .card{
+    background:var(--paper-card);
+    border:1px solid var(--line);
+    border-radius:var(--r-lg);
+    padding:24px 26px;
+  }
+  .card + .card{margin-top:14px;}
+  p{margin:0 0 12px;}
+  p:last-child{margin-bottom:0;}
+  .lead{font-size:17px;}
+  .soft{color:var(--ink-soft);}
+  .sub-title{font-weight:700;color:var(--navy);margin:0 0 10px;font-size:16px;}
+
+  /* ---------- welcome ---------- */
+  .welcome{
+    background:var(--sage-soft);
+    border:none;
+  }
+  .welcome .lead{font-weight:600;color:var(--navy);}
+
+  /* ---------- definition ---------- */
+  .definition{
+    text-align:center;
+    padding:18px 16px;
+    border-radius:var(--r-md);
+    background:var(--sand);
+    margin-bottom:22px;
+  }
+  .definition .word{font-weight:700;color:var(--navy);font-size:18px;display:block;margin-bottom:8px;}
+  .definition p{margin:0 0 10px;}
+  .definition .soft{font-size:14.5px;}
+  .welcome a{color:var(--navy);}
+
+  /* ---------- two paths diagram ---------- */
+  .paths{display:flex;flex-direction:column;gap:14px;margin-bottom:10px;}
+  .path{
+    border-radius:var(--r-md);
+    padding:14px 16px;
+  }
+  .path.auto{background:#F5F2EC;}
+  .path.aware{background:var(--sage-light);}
+  .path-label{font-size:13.5px;font-weight:700;margin-bottom:10px;display:block;}
+  .path.auto .path-label{color:var(--ink-soft);}
+  .path.aware .path-label{color:var(--saved);}
+  .flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px;}
+  .flow li{display:flex;align-items:center;gap:8px;}
+  .flow .step{
+    background:#fff;
+    white-space:normal;
+    border-radius:999px;
+    padding:6px 14px;
+    font-size:14.5px;
+    font-weight:600;
+    color:var(--ink);
+    border:1px solid var(--line);
+  }
+  .path.aware .step.key{background:var(--sage);color:#fff;border-color:var(--sage);}
+  .path.auto .step.end{background:#ECE6DA;}
+  .flow .arr{color:var(--ink-soft);font-size:15px;}
+  .flow li:last-child .arr{display:none;}
+  .caption{
+    text-align:center;color:var(--navy);font-weight:600;
+    margin:16px 0 22px;font-size:15.5px;
+  }
+
+  .benefits{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .benefits li{
+    display:flex;gap:10px;align-items:flex-start;
+    background:var(--paper);border-radius:var(--r-md);padding:12px 14px;font-size:15px;
+  }
+  .benefits li::before{
+    content:"";flex-shrink:0;width:9px;height:9px;border-radius:50%;
+    background:var(--sage);margin-top:9px;
+  }
+  .research{font-size:13.5px;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:12px;}
+
+  /* ---------- timeline ---------- */
+  .duration{
+    display:inline-block;background:var(--sage-light);color:var(--navy);
+    border-radius:999px;padding:4px 14px;font-size:14px;font-weight:700;margin-bottom:16px;
+  }
+  .timeline{list-style:none;margin:0;padding:0;position:relative;}
+  .timeline li{position:relative;padding-inline-start:44px;padding-bottom:18px;}
+  .timeline li:last-child{padding-bottom:0;}
+  .timeline li::before{
+    content:"";position:absolute;inset-inline-start:14px;top:30px;bottom:-2px;
+    width:2px;background:var(--sage-light);
+  }
+  .timeline li:last-child::before{display:none;}
+  .timeline .dot{
+    position:absolute;inset-inline-start:0;top:0;
+    width:30px;height:30px;border-radius:50%;
+    background:var(--navy);color:#fff;font-weight:700;font-size:14px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .timeline .t-title{font-weight:700;color:var(--navy);line-height:30px;}
+  .timeline .t-desc{color:var(--ink-soft);font-size:14.5px;}
+
+  .expect{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;}
+  .expect li{display:flex;gap:12px;align-items:flex-start;}
+  .expect svg{width:20px;height:20px;flex-shrink:0;margin-top:3px;stroke:var(--sage);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+  .rules{
+    margin-top:18px;background:var(--sand);border-radius:var(--r-md);padding:16px 18px;
+  }
+  .rules .sub-title{margin-bottom:8px;}
+  .rules ul{margin:0;padding-inline-start:20px;}
+  .rules li{margin-bottom:6px;}
+  .rules li:last-child{margin-bottom:0;}
+
+  /* ---------- ERANUT card ---------- */
+  .eranut{
+    border:2px solid var(--sage);
+    border-radius:var(--r-lg);
+    padding:22px 24px;
+    background:#fff;
+  }
+  .eranut .intro{margin-bottom:16px;}
+  .eranut ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;}
+  .eranut li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;}
+  .eranut .letter{
+    width:44px;height:44px;border-radius:50%;
+    background:var(--navy);color:#fff;font-weight:700;font-size:20px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .eranut li:last-child .letter{background:var(--sage);}
+  .eranut .e-title{font-weight:700;color:var(--navy);}
+  .eranut .e-desc{color:var(--ink-soft);font-size:14.5px;}
+  .cut-note{font-size:12.5px;color:var(--ink-soft);text-align:center;margin-top:10px;}
+
+  /* ---------- practice ---------- */
+  .kinds{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 22px;}
+  .kind{background:var(--paper);border-radius:var(--r-md);padding:16px;}
+  .kind .k-title{font-weight:700;color:var(--navy);margin-bottom:4px;}
+  .kind .k-desc{font-size:14.5px;color:var(--ink-soft);}
+
+  .fill{
+    background:var(--sage-soft);border-radius:var(--r-md);padding:18px;
+    display:flex;flex-direction:column;gap:12px;margin-bottom:18px;
+  }
+  .fill label{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-weight:600;color:var(--navy);}
+  .fill input[type=text], .chips input[type=text]{
+    flex:1;min-width:160px;
+    font:inherit;font-weight:400;color:var(--ink);
+    border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:#fff;
+  }
+  .fill input:focus, .chips input:focus{outline:2px solid var(--sage);outline-offset:1px;}
+
+  .recordings{
+    border:1.5px dashed var(--line);border-radius:var(--r-md);
+    padding:14px 16px;color:var(--ink-soft);font-size:14.5px;margin-bottom:22px;
+  }
+  .recordings .sub-title{margin-bottom:4px;}
+
+  .chips{display:flex;flex-wrap:wrap;gap:8px;}
+  .chip{
+    font:inherit;font-size:14.5px;cursor:pointer;
+    border:1px solid var(--line);background:#fff;color:var(--ink);
+    border-radius:999px;padding:7px 16px;
+  }
+  .chip[aria-pressed="true"]{background:var(--sage);border-color:var(--sage);color:#fff;}
+  .chips .other{display:flex;align-items:center;gap:8px;flex:1;min-width:220px;}
+
+  .save-status{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--saved);margin-top:14px;}
+  .save-status .dot{width:8px;height:8px;border-radius:50%;background:var(--saved);}
+
+  /* ---------- normal cards ---------- */
+  .normal{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  .n-card{background:var(--paper-card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px 20px;}
+  .n-card .quote{font-weight:700;color:var(--navy);margin-bottom:6px;}
+  .n-card .answer{font-size:14.5px;color:var(--ink-soft);}
+
+  /* ---------- toolbar / footer ---------- */
+  .toolbar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:8px;}
+  button.primary, button.secondary{
+    font:inherit;font-size:15px;cursor:pointer;border-radius:999px;padding:10px 22px;
+  }
+  button.primary{background:var(--navy);color:#fff;border:1px solid var(--navy);}
+  button.secondary{background:#fff;color:var(--navy);border:1px solid var(--line);}
+  footer{margin-top:40px;font-size:12.5px;color:var(--ink-soft);text-align:center;line-height:1.6;}
+
+  @media (max-width:640px){
+    .benefits, .normal{grid-template-columns:1fr;}
+    .kinds{grid-template-columns:1fr;}
+    .card{padding:20px 18px;}
+    h1.title{font-size:23px;}
+  }
+
+  @media print{
+    @page{size:A4;margin:14mm;}
+    body{background:#fff;font-size:13px;padding:0;}
+    header.masthead{background:none;color:var(--navy);border-radius:0;padding:0 0 10px;margin-bottom:18px;border-bottom:2px solid var(--sage);}
+    .eyebrow,.subtitle{color:var(--ink-soft);}
+    .back-link,.toolbar,.save-status{display:none !important;}
+    section{margin-bottom:18px;}
+    .card{padding:14px 16px;}
+    .definition{margin-bottom:12px;padding:10px;}
+    .card,.n-card,.eranut{break-inside:avoid;}
+    .section-head{break-after:avoid;margin-bottom:8px;}
+    #s-eranut,#s-normal{break-inside:avoid;}
+    .n-card{padding:10px 14px;}
+    .normal{gap:8px;}
+    .eranut{padding:14px 18px;}
+    .eranut ol{gap:8px;}
+    .timeline li{padding-bottom:10px;}
+    .chip{border-color:#999;}
+    .chip[aria-pressed="true"]{background:#fff;color:var(--ink);border:2px solid var(--ink);font-weight:700;}
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <a href="index-ru.html" class="back-link">‹ Назад к программе встреч</a>
+    <span class="eyebrow">Профилактика рецидива на основе осознанности — Рабочая тетрадь участника</span>
+    <h1 class="title">Стартовый набор для новых участников</h1>
+    <span class="subtitle">Всё, что нужно знать, чтобы почувствовать себя как дома уже с первой встречи</span>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ===== ברוכים הבאים ===== -->
+  <section id="s-welcome">
+    <div class="card welcome">
+      <p class="lead">Добро пожаловать в группу профилактики рецидива на основе осознанности.</p>
+      <p>Группа открыта для новых и опытных участников на каждой встрече. Каждая встреча самостоятельна, поэтому вы ничего не пропустили и ничего не нужно догонять. На каждой встрече мы вместе практикуем осознанность и говорим о практике и её связи с профилактикой рецидива.</p>
+      <p class="soft">С любыми вопросами о практике или техническими вопросами можно обратиться к ведущему группы, Эрезу Сиглеру, по почте <a href="mailto:erez.s3@meuhedet.co.il" dir="ltr">erez.s3@meuhedet.co.il</a></p>
+    </div>
+  </section>
+
+  <!-- ===== 1 מיינדפולנס והחלמה ===== -->
+  <section id="s-mindfulness">
+    <div class="section-head">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 21c-4-2.5-7-6-7-10a7 7 0 0 1 14 0c0 4-3 7.5-7 10z"/><path d="M12 8v6"/><path d="M9 11h6"/></svg>
+      </span>
+      <div><span class="kicker">1</span><h2>Осознанность и выздоровление</h2></div>
+    </div>
+    <div class="card">
+      <div class="definition">
+        <span class="word">Что такое осознанность?</span>
+        <p>Внимание к субъективному опыту — таким, каким он разворачивается перед нами от момента к моменту.<br>
+        <span class="soft">(То есть что мы видим, слышим и обоняем, что ощущаем в теле, какие мысли у нас возникают, какие чувства.)</span></p>
+        <p>С открытым, любопытным качеством, без осуждения и без критики. Осознанность — это качество сострадания и мягкости в исследовании себя и своего ума, а также практики, которые помогают нам это воплощать.</p>
+      </div>
+
+      <div class="paths" role="figure" aria-label="Два пути: автопилот и осознанность">
+        <div class="path auto">
+          <span class="path-label">Автопилот</span>
+          <ol class="flow">
+            <li><span class="step">Триггер</span><span class="arr">→</span></li>
+            <li><span class="step">Субъективный опыт (чувство, ощущение, мысль)</span><span class="arr">→</span></li>
+            <li><span class="step">Импульс</span><span class="arr">→</span></li>
+            <li><span class="step">Автоматическая реактивность</span><span class="arr">→</span></li>
+            <li><span class="step end">Употребление</span><span class="arr">→</span></li>
+          </ol>
+        </div>
+        <div class="path aware">
+          <span class="path-label">Осознанность</span>
+          <ol class="flow">
+            <li><span class="step">Триггер</span><span class="arr">→</span></li>
+            <li><span class="step">Субъективный опыт (чувство, ощущение, мысль)</span><span class="arr">→</span></li>
+            <li><span class="step">Импульс</span><span class="arr">→</span></li>
+            <li><span class="step key">Остановка и внимание</span><span class="arr">→</span></li>
+            <li><span class="step key">Осознанный отклик</span><span class="arr">→</span></li>
+          </ol>
+        </div>
+      </div>
+      <p class="caption">Импульс не исчезает, но открывается небольшое пространство, в котором можно выбрать.</p>
+
+      <p class="sub-title">Что может дать вам программа</p>
+      <ul class="benefits">
+        <li>Раньше распознавать триггеры</li>
+        <li>Выбирать отклик вместо автоматической реакции</li>
+        <li>Встречать трудные чувства здоровыми способами</li>
+        <li>Более доброе отношение к себе</li>
+        <li>Больше удовлетворения в отношениях</li>
+        <li>Больше поступков в согласии с вашими личными ценностями</li>
+      </ul>
+      <p class="research">Исследования показывают, что практика осознанности снижает тягу к употреблению и вероятность рецидива (Bowen et al., 2014).</p>
+    </div>
+  </section>
+
+  <!-- ===== 2 איך נראה מפגש ===== -->
+  <section id="s-session">
+    <div class="section-head">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+      </span>
+      <div><span class="kicker">2</span><h2>Как проходит встреча</h2></div>
+    </div>
+    <div class="card">
+      <span class="duration">Онлайн-встреча около 75 минут</span>
+      <ol class="timeline">
+        <li><span class="dot">1</span><div class="t-title">Начало и тема встречи</div></li>
+        <li><span class="dot">2</span><div class="t-title">Осознанная настройка (чек-ин)</div><div class="t-desc">Короткое упражнение, с которого начинается каждая встреча: останавливаемся и проверяем, что происходит в теле, в чувствах и в мыслях.</div></li>
+        <li><span class="dot">3</span><div class="t-title">Упражнение по теме</div></li>
+        <li><span class="dot">4</span><div class="t-title">Обсуждение того, что возникло</div></li>
+        <li><span class="dot">5</span><div class="t-title">Подведение итогов</div></li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <p class="sub-title">Что от вас ожидается</p>
+      <ul class="expect">
+        <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Не нужны предварительные знания. Нет «правильной» или «неправильной» практики.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Делиться — по желанию, можно просто слушать.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Сказанное в группе остаётся в группе.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>После срыва важно прийти — именно тогда.</span></li>
+      </ul>
+      <div class="rules">
+        <p class="sub-title">Правила группы</p>
+        <ul>
+          <li>Пожалуйста, не приходите на встречу после употребления.</li>
+          <li>Каждую неделю перед встречей будет приходить письмо. Просим ответить, придёте ли вы, а также если ожидается опоздание.</li>
+          <li>Присоединиться можно не позже 10 минут от начала встречи.</li>
+          <li>Встречи проходят онлайн: пожалуйста, подключайтесь в опрятном виде, из уединённого места без помех и со стабильным соединением.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3 מרחב ערנות ===== -->
+  <section id="s-eranut">
+    <div class="section-head">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M4 12h3"/><path d="M17 12h3"/><path d="M7 12a5 5 0 0 1 10 0"/><path d="M7 12a5 5 0 0 0 10 0"/></svg>
+      </span>
+      <div><span class="kicker">3</span><h2>Один инструмент домой: Пространство осознанности</h2></div>
+    </div>
+    <div class="eranut">
+      <p class="intro">Короткое упражнение, которое можно выполнять почти где угодно и когда угодно: в напряжённой ситуации, при импульсе или просто посреди дня.</p>
+      <ol>
+        <li><span class="letter">1</span><div><div class="e-title">Стоп</div><div class="e-desc">Остановитесь на мгновение и переключите внимание на свой внутренний опыт. Это первый шаг к выходу из автопилота.</div></div></li>
+        <li><span class="letter">2</span><div><div class="e-title">Ясное наблюдение</div><div class="e-desc">Замечайте ощущения в теле, чувства и мысли, которые у вас сейчас есть.</div></div></li>
+        <li><span class="letter">3</span><div><div class="e-title">Дыхание</div><div class="e-desc">Соберите внимание и направьте его на ощущение дыхания.</div></div></li>
+        <li><span class="letter">4</span><div><div class="e-title">Расширение</div><div class="e-desc">Снова расширьте осознанность на всё тело, мысли и чувства — мягко, исходя из принятия.</div></div></li>
+        <li><span class="letter">5</span><div><div class="e-title">Умелый отклик</div><div class="e-desc">Реагируйте осознанно, исходя из того, что действительно нужно, и того, как вы можете позаботиться о себе наилучшим образом.</div></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== 4 התרגול שלי ===== -->
+  <section id="s-practice">
+    <div class="section-head">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 20V11"/><path d="M12 11c0-3.5 2.5-6 6-6 0 3.5-2.5 6-6 6z"/><path d="M12 14c0-3-2-5-5-5 0 3 2 5 5 5z"/><path d="M8 20h8"/></svg>
+      </span>
+      <div><span class="kicker">4</span><h2>Моя практика</h2></div>
+    </div>
+    <div class="card">
+      <p class="lead">Осознанность — это навык, и, как мышца, он укрепляется практикой. Несколько минут в день могут принести сладкие плоды.</p>
+
+      <div class="kinds">
+        <div class="kind"><div class="k-title">Плановая практика</div><div class="k-desc">Прослушивание упражнения с аудиозаписью от 5 до 15 минут в большинство дней недели.</div></div>
+        <div class="kind"><div class="k-title">Осознанный момент</div><div class="k-desc">Намеренная остановка на мгновение в течение дня: направить внимание внутрь и спросить себя: «Как я сейчас?»</div></div>
+        <div class="kind"><div class="k-title">Осознанное действие</div><div class="k-desc">Еда, душ, ходьба или мытьё посуды — с попыткой выйти из автопилота и с вниманием к ощущениям и настоящему моменту.</div></div>
+      </div>
+
+      <p class="sub-title">Моё небольшое обязательство</p>
+      <div class="fill">
+        <label>Я буду практиковать в <input type="text" data-key="time" placeholder="например: утром, перед кофе"></label>
+        <label>С записью <input type="text" data-key="recording" placeholder="название записи"></label>
+      </div>
+
+      <!-- TODO: список аудиозаписей на иврите и русском — придёт от Эреза -->
+      <div class="recordings">
+        <p class="sub-title">Аудиозаписи для практики</p>
+        Список записей скоро появится здесь. А пока можно спросить у ведущего.
+      </div>
+
+      <p class="sub-title">Почему это важно для меня</p>
+      <div class="chips" id="chips">
+        <button type="button" class="chip" data-chip="recovery" aria-pressed="false">Поддержать мой процесс выздоровления</button>
+        <button type="button" class="chip" data-chip="stress" aria-pressed="false">Лучше справляться с трудными чувствами</button>
+        <button type="button" class="chip" data-chip="coping" aria-pressed="false">Научиться новым способам справляться</button>
+        <button type="button" class="chip" data-chip="mental" aria-pressed="false">Улучшить моё психическое здоровье</button>
+        <button type="button" class="chip" data-chip="new" aria-pressed="false">Попробовать что-то новое</button>
+        <button type="button" class="chip" data-chip="relations" aria-pressed="false">Улучшить мои реакции в важных для меня отношениях</button>
+        <span class="other"><span>Другое:</span><input type="text" data-key="other" placeholder="своими словами"></span>
+      </div>
+      <span class="save-status"><span class="dot"></span><span id="saveStatusText">Данные сохраняются только в вашем браузере и никуда не отправляются</span></span>
+    </div>
+  </section>
+
+  <!-- ===== 5 זה נורמלי אם ===== -->
+  <section id="s-normal">
+    <div class="section-head">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M3 14c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg>
+      </span>
+      <div><span class="kicker">5</span><h2>Это нормально, если…</h2></div>
+    </div>
+    <div class="normal">
+      <div class="n-card"><div class="quote">«Мысли постоянно блуждают».</div><div class="answer">Так устроен ум. Когда замечаете, что он отвлёкся, мягко возвращайтесь.</div></div>
+      <div class="n-card"><div class="quote">«Я не могу усидеть на месте».</div><div class="answer">Можно с любопытством исследовать, как это ощущается, или практиковать в движении.</div></div>
+      <div class="n-card"><div class="quote">«Я засыпаю».</div><div class="answer">Это нормально. Попробуйте сидеть прямо или практиковать с полуоткрытыми глазами.</div></div>
+      <div class="n-card"><div class="quote">«Я делаю это неправильно».</div><div class="answer">Здесь нет правильного и неправильного. Практикуем и смотрим, что возникает.</div></div>
+      <div class="n-card"><div class="quote">«Мне не становится лучше».</div><div class="answer">Цель не в том, чтобы чувствовать себя иначе, а в том, чтобы встретиться с тем, что есть.</div></div>
+      <div class="n-card"><div class="quote">«Я забыл(а) практиковать».</div><div class="answer">Это бывает со всеми. Вернуться можно в любой момент, а напоминание в телефоне помогает.</div></div>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <button class="primary" id="printBtn" type="button">Печать / сохранить как PDF</button>
+    <button class="secondary" id="clearBtn" type="button">Очистить</button>
+  </div>
+
+  <footer>
+    Основано на:<br>
+    <span dir="ltr">Roos, Stein, Kirouac, Bowen &amp; Witkiewitz (2021). A Clinician's Guide to MBRP Rolling Admission.</span><br>
+    <span dir="ltr">Bowen, Chawla, Grow &amp; Marlatt (2021). Mindfulness-Based Relapse Prevention for Addictive Behaviors, Second Edition. Guilford Press.</span>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  const STORAGE_KEY = 'mbrp_chadash_ru_v1';
+  const statusText = document.getElementById('saveStatusText');
+  const inputs = document.querySelectorAll('input[data-key]');
+  const chips = document.querySelectorAll('.chip');
+
+  function load(){
+    try{ return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {}; }catch(e){ return {}; }
+  }
+  let data = load();
+  data.chips = data.chips || {};
+
+  function save(){
+    try{
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      statusText.textContent = 'Сохранено ✓ ' + new Date().toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'});
+    }catch(e){
+      statusText.textContent = 'Локальное сохранение недоступно в этом браузере';
+    }
+  }
+
+  function render(){
+    inputs.forEach(el => { el.value = data[el.dataset.key] || ''; });
+    chips.forEach(c => c.setAttribute('aria-pressed', data.chips[c.dataset.chip] ? 'true' : 'false'));
+  }
+
+  let t = null;
+  inputs.forEach(el => el.addEventListener('input', () => {
+    data[el.dataset.key] = el.value;
+    statusText.textContent = 'Сохранение...';
+    clearTimeout(t); t = setTimeout(save, 400);
+  }));
+  chips.forEach(c => c.addEventListener('click', () => {
+    const on = c.getAttribute('aria-pressed') !== 'true';
+    c.setAttribute('aria-pressed', on ? 'true' : 'false');
+    data.chips[c.dataset.chip] = on;
+    save();
+  }));
+
+  document.getElementById('printBtn').addEventListener('click', () => window.print());
+  document.getElementById('clearBtn').addEventListener('click', () => {
+    if(confirm('Очистить все данные? Это действие нельзя отменить.')){
+      data = {chips:{}}; save(); render();
+    }
+  });
+
+  render();
+})();
+</script>
+
+</body>
+</html>
