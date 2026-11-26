@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Встреча 6 — Мысли как облака, импульсы как волны | Профилактика рецидива на основе осознанности</title>
+<style>
+  :root{
+    --navy: #1E3A52;
+    --navy-deep: #16293b;
+    --sage: #6E8F72;
+    --sage-light: #E7EEE6;
+    --paper: #FAF8F3;
+    --paper-card: #FFFFFF;
+    --ink: #2B2B27;
+    --ink-soft: #57544c;
+    --line: #DCD5C7;
+    --saved: #4C7A52;
+    --risk: #B9694A;
+    --risk-light: #F6E9E3;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    line-height:1.65;
+    font-size:16px;
+    padding-bottom:60px;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px;}
+
+  header.masthead{
+    background:linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 100%);
+    color:#fff;
+    padding:36px 0 30px;
+    margin-bottom:36px;
+  }
+  header.masthead .wrap{display:flex;flex-direction:column;gap:6px;}
+  .back-link{
+    color:#CFE0D5;
+    font-size:13.5px;
+    text-decoration:none;
+    margin-bottom:6px;
+    width:fit-content;
+  }
+  .back-link:hover{ text-decoration:underline; }
+  .eyebrow{
+    font-size:13px;
+    letter-spacing:.04em;
+    color:#BFD1C6;
+    font-weight:600;
+  }
+  h1.title{
+    margin:2px 0 0;
+    font-size:26px;
+    font-weight:700;
+    line-height:1.35;
+  }
+  .subtitle{
+    color:#CFE0D5;
+    font-size:15px;
+    margin-top:4px;
+  }
+
+  section{margin-bottom:40px;}
+  .section-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    margin-bottom:14px;
+    border-bottom:2px solid var(--sage);
+    padding-bottom:8px;
+  }
+  .section-num{
+    font-variant-numeric: tabular-nums;
+    font-weight:700;
+    color:var(--sage);
+    font-size:15px;
+    background:var(--sage-light);
+    padding:3px 10px;
+    border-radius:20px;
+    white-space:nowrap;
+  }
+  .section-head h2{
+    margin:0;
+    font-size:20px;
+    color:var(--navy);
+    font-weight:700;
+  }
+
+  .card{
+    background:var(--paper-card);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:22px 24px;
+  }
+
+  .topic-text p{margin:0 0 14px;}
+  .topic-text p:last-child{margin-bottom:0;}
+
+  .facilitator-note{
+    margin-bottom:20px;
+    border:1px dashed var(--line);
+    border-radius:8px;
+    padding:12px 14px;
+    font-size:13.5px;
+    color:var(--ink-soft);
+    background:#FCFBF8;
+  }
+  .facilitator-note strong{ color:var(--navy); }
+
+  .practice-steps{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:14px;}
+  .practice-steps li{
+    display:grid;
+    grid-template-columns:32px 1fr;
+    gap:12px;
+  }
+  .practice-steps .pnum{
+    width:32px;height:32px;border-radius:8px;
+    background:var(--navy);color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    font-weight:700;font-size:14px;flex-shrink:0;
+  }
+  .practice-steps .ptitle{font-weight:700;color:var(--navy);margin-bottom:3px;}
+  .practice-steps .pdesc{color:var(--ink-soft);font-size:14.5px;}
+
+  .log-intro{
+    display:flex;justify-content:space-between;align-items:flex-end;
+    gap:16px;flex-wrap:wrap;margin-bottom:14px;
+  }
+  .log-intro .instructions{color:var(--ink-soft);font-size:14.5px;max-width:560px;}
+  .save-status{
+    font-size:13px;
+    color:var(--saved);
+    display:flex;align-items:center;gap:6px;
+    white-space:nowrap;
+  }
+  .save-status .dot{
+    width:8px;height:8px;border-radius:50%;background:var(--saved);
+    display:inline-block;
+  }
+
+  .log-table-scroll{overflow-x:auto;border-radius:10px;border:1px solid var(--line);}
+  table.log{
+    width:100%;
+    border-collapse:collapse;
+    min-width:680px;
+    background:var(--paper-card);
+  }
+  table.log thead th{
+    background:var(--navy);
+    color:#fff;
+    font-size:13px;
+    font-weight:600;
+    padding:12px 8px;
+    text-align:center;
+    border-right:1px solid rgba(255,255,255,.15);
+  }
+  table.log thead th:last-child{border-right:none;}
+  table.log td{
+    border-top:1px solid var(--line);
+    border-right:1px solid var(--line);
+    padding:7px;
+    vertical-align:top;
+  }
+  table.log td:last-child{border-right:none;}
+  table.log tbody tr:nth-child(even){background:#FCFBF8;}
+  .cell-day{width:100px;}
+  .cell-minutes{width:100px;}
+  .cell-mid{width:170px;}
+  .cell-narrow{width:150px;}
+  .cell-notes{min-width:170px;}
+  .cell-yn{width:90px;}
+  .minutes-row{display:flex;align-items:center;gap:5px;}
+  .minutes-row span{font-size:12.5px;color:var(--ink-soft);white-space:nowrap;}
+
+  input[type="text"], textarea, select{
+    width:100%;
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:7px 8px;
+    font-family:inherit;
+    font-size:14px;
+    color:var(--ink);
+    background:#fff;
+    resize:vertical;
+  }
+  input[type="text"]:focus, textarea:focus, select:focus{
+    outline:none;
+    border-color:var(--sage);
+    box-shadow:0 0 0 3px var(--sage-light);
+  }
+  table.log textarea{min-height:44px;}
+
+  .risk-pill{
+    display:inline-block;
+    font-size:11px;
+    font-weight:700;
+    color:#fff;
+    background:var(--risk);
+    padding:1px 9px;
+    border-radius:10px;
+  }
+
+  .reflect-block{margin-bottom:24px;}
+  .reflect-block:last-child{margin-bottom:0;}
+  .reflect-q{
+    font-weight:700;
+    color:var(--navy);
+    font-size:15px;
+    margin-bottom:8px;
+  }
+  .reflect-block textarea{min-height:110px;}
+
+  .toolbar{
+    display:flex;
+    gap:10px;
+    margin-top:16px;
+    flex-wrap:wrap;
+  }
+  button{
+    font-family:inherit;
+    font-size:14px;
+    font-weight:600;
+    border-radius:8px;
+    padding:9px 18px;
+    cursor:pointer;
+    border:1px solid var(--line);
+    background:#fff;
+    color:var(--navy);
+    transition:background .15s ease;
+  }
+  button:hover{background:var(--sage-light);}
+  button.primary{
+    background:var(--navy);
+    color:#fff;
+    border-color:var(--navy);
+  }
+  button.primary:hover{background:var(--navy-deep);}
+
+  footer{
+    text-align:center;
+    color:var(--ink-soft);
+    font-size:12.5px;
+    margin-top:50px;
+    padding-top:18px;
+    border-top:1px solid var(--line);
+  }
+
+  @media print{
+    header.masthead{background:var(--navy) !important; -webkit-print-color-adjust:exact; print-color-adjust:exact;}
+    .toolbar, .save-status{display:none !important;}
+    button{display:none !important;}
+    body{padding-bottom:0;}
+  }
+
+  @media (max-width:600px){
+    h1.title{font-size:21px;}
+    .card{padding:16px;}
+    .log-intro{flex-direction:column;align-items:flex-start;}
+  }
+  .two-up{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .two-up > div{min-width:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;}
+  .two-up h3{margin:0 0 8px;font-size:17px;color:var(--navy);display:flex;align-items:center;gap:8px;}
+  .two-up p{margin:0 0 10px;}
+  .two-up svg{display:block;width:100%;height:auto;margin:6px 0 10px;}
+  .q-list{margin:0;padding-inline-start:20px;color:var(--ink-soft);font-size:14.5px;}
+  .q-list li{margin-bottom:4px;}
+  .cycle-step{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:#fff;}
+  .cycle-step label{display:block;font-weight:700;color:var(--navy);margin-bottom:6px;}
+  .cycle-step .hint{font-weight:400;color:var(--ink-soft);font-size:13.5px;}
+  .cycle-arrow{text-align:center;color:var(--sage);font-size:20px;line-height:1;margin:6px 0;}
+  .cycle-paths{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .cycle-paths > div{min-width:0;display:flex;flex-direction:column;gap:10px;}
+  .path-title{font-weight:700;text-align:center;border-radius:8px;padding:6px;}
+  .path-auto .path-title{background:#F3E7E2;color:#8a4b3c;}
+  .path-aware .path-title{background:var(--sage-light);color:var(--navy);}
+  .cycle-step textarea{width:100%;min-height:64px;box-sizing:border-box;}
+  .compassion-box{margin-top:18px;background:var(--sage-light);border-radius:10px;padding:16px 18px;}
+  .compassion-box h3{margin:0 0 6px;font-size:16px;color:var(--navy);}
+  .compassion-box p{margin:0;}
+  @media (max-width:640px){.two-up,.cycle-paths{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <a href="index-ru.html" class="back-link">‹ Назад к программе встреч</a>
+    <span class="eyebrow">Профилактика рецидива на основе осознанности — Рабочая тетрадь участника</span>
+    <h1 class="title">Встреча 6: Мысли как облака, импульсы как волны</h1>
+    <span class="subtitle">Страницы 6.1–6.4 · Тема и практика, мысли и импульсы, цикл рецидива и лист учёта</span>
+  </div>
+</header>
+
+<div class="wrap">
+
+
+  <!-- 6.1 -->
+  <section id="s6-1">
+    <div class="section-head">
+      <span class="section-num">6.1</span>
+      <h2>Тема встречи 6 и ежедневная практика</h2>
+    </div>
+    <div class="card">
+      <div class="topic-text">
+        <p><strong>Тема:</strong> Мы много практиковали замечание блуждающего ума и мягкое возвращение к дыханию и телу. На этой встрече мы направим внимание на сами мысли и будем учиться относиться к ним как к словам или образам, которые проходят через ум и которым мы можем выбирать, верить или нет. Мы рассмотрим роль мыслей в цикле рецидива и познакомимся с сёрфингом на волне импульса: импульсы и тяга поднимаются, как волна, достигают пика и проходят. На них можно скользить, не борясь с ними и не поддаваясь им.</p>
+      </div>
+      <ol class="practice-steps">
+        <li><span class="pnum">1</span><div><div class="ptitle">Практика на выбор</div><div class="pdesc">Добавьте к своей ежедневной практике упражнение «Листья на ручье». Продолжайте записи в листе учёта (страница 6.4).</div></div></li>
+        <li><span class="pnum">2</span><div><div class="ptitle">Пространство осознанности</div><div class="pdesc">Практикуйте регулярно и каждый раз, когда возникают трудные чувства, ощущения или импульсы.</div></div></li>
+        <li><span class="pnum">3</span><div><div class="ptitle">Лист «Цикл рецидива»</div><div class="pdesc">Заполните страницу 6.3.</div></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 6.2 -->
+  <section id="s6-2">
+    <div class="section-head">
+      <span class="section-num">6.2</span>
+      <h2>Мысли как облака, импульсы как волны</h2>
+    </div>
+    <div class="card">
+      <div class="two-up">
+        <div>
+          <h3>Мысли</h3>
+          <svg viewBox="0 0 320 120" role="img" aria-label="Облака, проплывающие по небу">
+          <g fill="var(--sage-light)" stroke="var(--sage)" stroke-width="2">
+            <path d="M60 78 a18 18 0 0 1 6-35 a24 24 0 0 1 44-6 a18 18 0 0 1 20 41 z"/>
+            <path d="M190 60 a14 14 0 0 1 5-27 a19 19 0 0 1 35-5 a14 14 0 0 1 16 32 z" opacity=".8"/>
+            <path d="M236 100 a10 10 0 0 1 3-19 a13 13 0 0 1 24-4 a10 10 0 0 1 11 23 z" opacity=".6"/>
+          </g>
+          <path d="M150 104 h-40 m8 -6 l-8 6 l8 6" fill="none" stroke="var(--line)" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+          <p>Мысли — это слова и образы, которые проходят через ум. Они возникают сами по себе, так же как лёгкие дышат, а сердце бьётся. Мысль не обязательно правда, и она не приказ.</p>
+          <p>Когда мы автоматически верим мысли вроде «я не справлюсь с этим, поможет только употребление», она может привести к употреблению. Осознанность помогает нам сделать шаг назад и увидеть мысль просто как мысль.</p>
+        </div>
+        <div>
+          <h3>Импульсы</h3>
+          <svg viewBox="0 0 320 120" role="img" aria-label="Волна: подъём, пик и спад">
+          <path d="M10 100 C 70 100, 110 22, 160 22 S 250 100, 310 100" fill="none" stroke="var(--sage)" stroke-width="4" stroke-linecap="round"/>
+          <line x1="10" y1="104" x2="310" y2="104" stroke="var(--line)" stroke-width="1.5"/>
+          <text x="265" y="76" font-size="13" fill="var(--navy)" text-anchor="middle">спад</text>
+          <text x="160" y="14" font-size="13" fill="var(--navy)" text-anchor="middle" font-weight="700">пик</text>
+          <text x="55" y="76" font-size="13" fill="var(--navy)" text-anchor="middle">подъём</text>
+        </svg>
+          <p>Импульс похож на волну: он поднимается, достигает пика и спадает. В момент импульса можно остановиться и спросить себя:</p>
+          <ul class="q-list">
+            <li>Как этот импульс ощущается сейчас в теле?</li>
+            <li>Как он ощущается в уме?</li>
+            <li>Что мне на самом деле нужно сейчас? (см. потребности во встрече 5)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6.3 -->
+  <section id="s6-3">
+    <div class="section-head">
+      <span class="section-num">6.3</span>
+      <h2>Рабочий лист — Цикл рецидива</h2>
+    </div>
+    <div class="card">
+      <div class="log-intro">
+        <p class="instructions">Вспомните ситуацию, которая в прошлом привела к автоматической реакции, или представьте ситуацию, которая может оказаться опасной в будущем. Запишите триггер и первую реакцию, а затем то, что происходит на каждом из двух путей. Записи автоматически сохраняются только в вашем браузере.</p>
+        <span class="save-status" id="saveStatus63"><span class="dot"></span><span id="saveStatusText63">Ваши данные сохранены на этом устройстве</span></span>
+      </div>
+
+      <div class="cycle-step"><label for="c_trigger">Триггер</label><textarea id="c_trigger" placeholder="Что произошло?"></textarea></div>
+      <div class="cycle-arrow">↓</div>
+      <div class="cycle-step"><label for="c_reaction">Первая реакция <span class="hint">(ощущения, чувства, мысли, импульс)</span></label><textarea id="c_reaction"></textarea></div>
+      <div class="cycle-arrow">↓</div>
+      <div class="cycle-paths">
+        <div class="path-auto">
+          <div class="path-title">Автопилот</div>
+          <div class="cycle-step"><label for="c_auto_how">Верим мыслям и действуем по импульсу <span class="hint">(Какие мысли? Что я сделал.а?)</span></label><textarea id="c_auto_how"></textarea></div>
+          <div class="cycle-step"><label for="c_auto_out">К чему это ведёт?</label><textarea id="c_auto_out"></textarea></div>
+        </div>
+        <div class="path-aware">
+          <div class="path-title">Осознанный отклик</div>
+          <div class="cycle-step"><label for="c_aware_how">Останавливаемся, наблюдаем, видим мысль как мысль и остаёмся с дискомфортом <span class="hint">(Как это выглядит?)</span></label><textarea id="c_aware_how"></textarea></div>
+          <div class="cycle-step"><label for="c_aware_out">К чему это ведёт?</label><textarea id="c_aware_out"></textarea></div>
+        </div>
+      </div>
+
+      <div class="compassion-box">
+        <h3>А если я сорвался.ась?</h3>
+        <p>Срыв — это не конец пути. В трудные моменты можно остановиться и сказать себе: «Это нормально — так себя чувствовать. Я делаю всё, что в моих силах». Всем нам иногда бывает трудно, и мы не одни в этом. Сострадание к себе помогает нам подняться и вернуться на путь, вместо того чтобы скатиться в самокритику, которая подпитывает цикл.</p>
+      </div>
+
+      <div class="toolbar">
+        <button id="clearBtn63">Очистить лист</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6.4 -->
+  <section id="s6-4">
+    <div class="section-head">
+      <span class="section-num">6.4</span>
+      <h2>Лист учёта ежедневной практики</h2>
+    </div>
+    <div class="card">
+      <div class="log-intro">
+        <p class="instructions">Каждый день отмечайте формальную практику, осознанность в повседневной деятельности и использование Пространства осознанности. Записи автоматически сохраняются только в вашем браузере.</p>
+        <span class="save-status" id="saveStatus64"><span class="dot"></span><span id="saveStatusText64">Ваши данные сохранены на этом устройстве</span></span>
+      </div>
+      <div class="log-table-scroll">
+        <table class="log">
+          <thead>
+            <tr>
+              <th class="cell-day">День / дата</th>
+              <th class="cell-minutes">Формальная практика</th>
+              <th class="cell-mid">Повседневная деятельность</th>
+              <th class="cell-mid">Пространство осознанности</th>
+              <th class="cell-notes">Заметки</th>
+            </tr>
+          </thead>
+          <tbody id="dailyLogBody"></tbody>
+        </table>
+      </div>
+      <div class="toolbar">
+        <button class="primary" id="printBtn">Печать / сохранить как PDF</button>
+        <button id="clearBtn64">Очистить лист</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Основано на: Bowen, Chawla, Grow &amp; Marlatt (2021). Mindfulness-Based Relapse Prevention for Addictive Behaviors, Second Edition: A Clinician's Guide. Guilford Press.
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  function escapeHtml(str){
+    return String(str)
+      .replaceAll('&','&amp;')
+      .replaceAll('<','&lt;')
+      .replaceAll('>','&gt;')
+      .replaceAll('"','&quot;');
+  }
+
+  function wireTable(opts){
+    // opts: {storageKey, rows, bodyEl, statusEl, clearBtnEl, rowHtml(i, rowData)}
+    function loadData(){
+      try{ const raw = localStorage.getItem(opts.storageKey); return raw ? JSON.parse(raw) : {}; }
+      catch(e){ return {}; }
+    }
+    function saveData(data){
+      try{
+        localStorage.setItem(opts.storageKey, JSON.stringify(data));
+        opts.statusEl.textContent = 'Сохранено ✓ ' + new Date().toLocaleTimeString('he-IL', {hour:'2-digit', minute:'2-digit'});
+      }catch(e){
+        opts.statusEl.textContent = 'Локальное сохранение недоступно в этом браузере';
+      }
+    }
+    let data = loadData();
+
+    function build(){
+      opts.bodyEl.innerHTML = '';
+      for(let i=1; i<=opts.rows; i++){
+        const r = data['row'+i] || {};
+        const tr = document.createElement('tr');
+        tr.innerHTML = opts.rowHtml(i, r);
+        opts.bodyEl.appendChild(tr);
+      }
+    }
+
+    let saveTimeout = null;
+    opts.bodyEl.addEventListener('input', function(e){
+      const m = e.target.id.match(/^r(\d+)_(\w+)$/);
+      if(!m) return;
+      const key = 'row' + m[1];
+      const field = m[2];
+      if(!data[key]) data[key] = {};
+      data[key][field] = e.target.value;
+
+      opts.statusEl.textContent = 'Сохранение...';
+      clearTimeout(saveTimeout);
+      saveTimeout = setTimeout(() => saveData(data), 400);
+    });
+
+    if(opts.clearBtnEl){
+      opts.clearBtnEl.addEventListener('click', function(){
+        if(confirm('Очистить весь лист? Это действие необратимо.')){
+          data = {};
+          saveData(data);
+          build();
+        }
+      });
+    }
+
+    build();
+    if(Object.keys(data).length){
+      opts.statusEl.textContent = 'Загружено из последнего сохранения на этом устройстве';
+    }
+  }
+
+  // 6.4 — daily practice log
+  wireTable({
+    storageKey: 'mbrp_session6_dailylog_ru_v1',
+    rows: 7,
+    bodyEl: document.getElementById('dailyLogBody'),
+    statusEl: document.getElementById('saveStatusText64'),
+    clearBtnEl: document.getElementById('clearBtn64'),
+    rowHtml: (i, r) => `
+      <td class="cell-day"><input type="text" id="r${i}_day" placeholder="вторник, 12.03" value="${escapeHtml(r.day||'')}"></td>
+      <td class="cell-minutes">
+        <div class="minutes-row">
+          <input type="number" min="0" id="r${i}_minutes" placeholder="0" value="${escapeHtml(r.minutes||'')}">
+          <span>мин.</span>
+        </div>
+      </td>
+      <td class="cell-mid"><textarea id="r${i}_activity" placeholder="Какие занятия?">${escapeHtml(r.activity||'')}</textarea></td>
+      <td class="cell-mid"><textarea id="r${i}_sober" placeholder="Сколько раз? В каких ситуациях?">${escapeHtml(r.sober||'')}</textarea></td>
+      <td class="cell-notes"><textarea id="r${i}_notes" placeholder="Наблюдения, заметки...">${escapeHtml(r.notes||'')}</textarea></td>
+    `
+  });
+
+  // 6.3 — relapse cycle worksheet
+  (function(){
+    const STORAGE_KEY = 'mbrp_session6_cycle_ru_v1';
+    const statusEl = document.getElementById('saveStatusText63');
+    const ids = ['c_trigger','c_reaction','c_auto_how','c_auto_out','c_aware_how','c_aware_out'];
+    const els = ids.map(id => document.getElementById(id));
+    function loadData(){
+      try{ const raw = localStorage.getItem(STORAGE_KEY); return raw ? JSON.parse(raw) : {}; }
+      catch(e){ return {}; }
+    }
+    function saveData(data){
+      try{
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+        statusEl.textContent = 'Сохранено ✓ ' + new Date().toLocaleTimeString('he-IL', {hour:'2-digit', minute:'2-digit'});
+      }catch(e){
+        statusEl.textContent = 'Локальное сохранение недоступно в этом браузере';
+      }
+    }
+    let data = loadData();
+    els.forEach(el => { el.value = data[el.id] || ''; });
+    if(Object.keys(data).length){ statusEl.textContent = 'Загружено из последнего сохранения на этом устройстве'; }
+    let saveTimeout = null;
+    els.forEach(el => el.addEventListener('input', function(){
+      data[el.id] = el.value;
+      statusEl.textContent = 'Сохранение...';
+      clearTimeout(saveTimeout);
+      saveTimeout = setTimeout(() => saveData(data), 400);
+    }));
+    document.getElementById('clearBtn63').addEventListener('click', function(){
+      if(confirm('Очистить рабочий лист? Это действие необратимо.')){
+        data = {};
+        els.forEach(el => { el.value = ''; });
+        saveData(data);
+      }
+    });
+  })();
+
+  document.getElementById('printBtn').addEventListener('click', function(){
+    window.print();
+  });
+})();
+</script>
+
+</body>
+</html>

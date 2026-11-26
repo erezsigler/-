@@ -285,6 +285,11 @@
     .card{padding:16px;}
     .log-intro{flex-direction:column;align-items:flex-start;}
   }
+  .practice-steps{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:14px;}
+  .practice-steps li{display:grid;grid-template-columns:32px 1fr;gap:12px;}
+  .practice-steps .pnum{width:32px;height:32px;border-radius:8px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0;}
+  .practice-steps .ptitle{font-weight:700;color:var(--navy);margin-bottom:3px;}
+  .practice-steps .pdesc{color:var(--ink-soft);font-size:14.5px;}
 </style>
 </head>
 <body>
@@ -294,7 +299,7 @@
     <a href="index.html" class="back-link">‹ חזרה לתוכנית המפגשים</a>
     <span class="eyebrow">מניעת הישנות מבוססת מיינדפולנס — חוברת משתתף</span>
     <h1 class="title">צרכים וערכים: התרמיל והמצפן במסע ההחלמה</h1>
-    <span class="subtitle">דפים 5.1–5.4 · הסבר, חקירה אישית, רגעים מאתגרים וגיליון מעקב</span>
+    <span class="subtitle">דפים 5.1–5.5 · נושא המפגש, צרכים וערכים, חקירה אישית, רגעים מאתגרים וגיליון מעקב</span>
   </div>
 </header>
 
@@ -304,6 +309,24 @@
   <section id="s5-1">
     <div class="section-head">
       <span class="section-num">5.1</span>
+      <h2>נושא מפגש 5 ותרגול יומי</h2>
+    </div>
+    <div class="card">
+      <div class="topic-text">
+        <p><strong>נושא:</strong> עד עכשיו התמקדנו ברגעים עצמם: בטריגרים, בדחפים ובמצבי הסיכון. במפגש זה נרחיב את המבט אל מה שמחזיק אותנו לאורך הדרך: הצרכים הרגשיים שלנו, התרמיל שאנחנו נושאים, והערכים שלנו, המצפן שמכוון אותנו. כשאנחנו מכירים אותם, מרחב הערנות יכול להוביל אותנו לא רק הרחק מתגובה אוטומטית, אלא גם אל פעולה מיומנת שמשרתת אותנו.</p>
+      </div>
+      <ol class="practice-steps">
+        <li><span class="pnum">1</span><div><div class="ptitle">תרגול פורמלי לבחירה</div><div class="pdesc">מדי יום, ותעדו בגיליון המעקב (דף 5.5).</div></div></li>
+        <li><span class="pnum">2</span><div><div class="ptitle">מרחב ערנות</div><div class="pdesc">ובכל רגע מאתגר, לשאול איזה צורך או ערך קשור אליו.</div></div></li>
+        <li><span class="pnum">3</span><div><div class="ptitle">חקירה אישית וגיליון הרגעים המאתגרים</div><div class="pdesc">מלאו את דפים 5.3 ו־5.4.</div></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 5.2 -->
+  <section id="s5-2">
+    <div class="section-head">
+      <span class="section-num">5.2</span>
       <h2>צרכים וערכים</h2>
     </div>
     <div class="card">
@@ -375,10 +398,10 @@
     </div>
   </section>
 
-  <!-- 5.2 -->
-  <section id="s5-2">
+  <!-- 5.3 -->
+  <section id="s5-3">
     <div class="section-head">
-      <span class="section-num">5.2</span>
+      <span class="section-num">5.3</span>
       <h2>חקירה אישית</h2>
     </div>
     <div class="card">
@@ -402,7 +425,7 @@
       <div class="subhead">ערכים</div>
 
       <div class="reflect-block">
-        <div class="reflect-q">מה הם הערכים שלי, בתחומים שונים? (ראו רשימת התחומים בדף 5.1)</div>
+        <div class="reflect-q">מה הם הערכים שלי, בתחומים שונים? (ראו רשימת התחומים בדף 5.2)</div>
         <textarea id="r52_values" placeholder="כתבו כאן על התחומים שחשובים לכם..."></textarea>
       </div>
 
@@ -422,10 +445,10 @@
     </div>
   </section>
 
-  <!-- 5.3 -->
-  <section id="s5-3">
+  <!-- 5.4 -->
+  <section id="s5-4">
     <div class="section-head">
-      <span class="section-num">5.3</span>
+      <span class="section-num">5.4</span>
       <h2>גיליון מעקב — התמודדות עם רגעים מאתגרים</h2>
     </div>
     <div class="card">
@@ -453,10 +476,10 @@
     </div>
   </section>
 
-  <!-- 5.4 -->
-  <section id="s5-4">
+  <!-- 5.5 -->
+  <section id="s5-5">
     <div class="section-head">
-      <span class="section-num">5.4</span>
+      <span class="section-num">5.5</span>
       <h2>גיליון מעקב תרגול יומי</h2>
     </div>
     <div class="card">
@@ -503,7 +526,7 @@
       .replaceAll('"','&quot;');
   }
 
-  // ---------- 5.2 personal exploration (free text fields) ----------
+  // ---------- 5.3 personal exploration (free text fields) ----------
   (function(){
     const STORAGE_KEY = 'mbrp_session5_exploration_v1';
     const statusEl = document.getElementById('saveStatusText52');
@@ -545,7 +568,7 @@
     });
   })();
 
-  // ---------- 5.3 challenging moments log ----------
+  // ---------- 5.4 challenging moments log ----------
   (function(){
     const STORAGE_KEY = 'mbrp_session5_moments_v1';
     const ROWS = 5;
@@ -609,7 +632,7 @@
     }
   })();
 
-  // ---------- 5.4 daily practice log ----------
+  // ---------- 5.5 daily practice log ----------
   (function(){
     const STORAGE_KEY = 'mbrp_session5_dailylog_v1';
     const ROWS = 7;

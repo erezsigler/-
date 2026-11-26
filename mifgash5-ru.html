@@ -285,6 +285,11 @@
     .card{padding:16px;}
     .log-intro{flex-direction:column;align-items:flex-start;}
   }
+  .practice-steps{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:14px;}
+  .practice-steps li{display:grid;grid-template-columns:32px 1fr;gap:12px;}
+  .practice-steps .pnum{width:32px;height:32px;border-radius:8px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0;}
+  .practice-steps .ptitle{font-weight:700;color:var(--navy);margin-bottom:3px;}
+  .practice-steps .pdesc{color:var(--ink-soft);font-size:14.5px;}
 </style>
 </head>
 <body>
@@ -294,7 +299,7 @@
     <a href="index-ru.html" class="back-link">‹ Назад к программе встреч</a>
     <span class="eyebrow">Профилактика рецидива на основе осознанности — Рабочая тетрадь участника</span>
     <h1 class="title">Потребности и ценности: рюкзак и компас на пути выздоровления</h1>
-    <span class="subtitle">Страницы 5.1–5.4 · Объяснение, личное исследование, трудные моменты и лист учёта</span>
+    <span class="subtitle">Страницы 5.1–5.5 · Тема встречи, потребности и ценности, личное исследование, трудные моменты и лист учёта</span>
   </div>
 </header>
 
@@ -304,6 +309,24 @@
   <section id="s5-1">
     <div class="section-head">
       <span class="section-num">5.1</span>
+      <h2>Тема встречи 5 и ежедневная практика</h2>
+    </div>
+    <div class="card">
+      <div class="topic-text">
+        <p><strong>Тема:</strong> До сих пор мы сосредотачивались на самих моментах: на триггерах, импульсах и ситуациях риска. На этой встрече мы расширим взгляд на то, что поддерживает нас на протяжении пути: наши эмоциональные потребности — рюкзак, который мы несём, и наши ценности — компас, который нас направляет. Когда мы их знаем, Пространство осознанности может вести нас не только прочь от автоматической реакции, но и к умелому действию, которое нам служит.</p>
+      </div>
+      <ol class="practice-steps">
+        <li><span class="pnum">1</span><div><div class="ptitle">Формальная практика на выбор</div><div class="pdesc">Каждый день, с отметкой в листе учёта (страница 5.5).</div></div></li>
+        <li><span class="pnum">2</span><div><div class="ptitle">Пространство осознанности</div><div class="pdesc">И в каждый трудный момент спрашивайте себя, какая потребность или ценность с ним связана.</div></div></li>
+        <li><span class="pnum">3</span><div><div class="ptitle">Личное исследование и лист трудных моментов</div><div class="pdesc">Заполните страницы 5.3 и 5.4.</div></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 5.2 -->
+  <section id="s5-2">
+    <div class="section-head">
+      <span class="section-num">5.2</span>
       <h2>Потребности и ценности</h2>
     </div>
     <div class="card">
@@ -375,10 +398,10 @@
     </div>
   </section>
 
-  <!-- 5.2 -->
-  <section id="s5-2">
+  <!-- 5.3 -->
+  <section id="s5-3">
     <div class="section-head">
-      <span class="section-num">5.2</span>
+      <span class="section-num">5.3</span>
       <h2>Личное исследование</h2>
     </div>
     <div class="card">
@@ -402,7 +425,7 @@
       <div class="subhead">Ценности</div>
 
       <div class="reflect-block">
-        <div class="reflect-q">Какие у меня ценности, в разных сферах? (см. список сфер на странице 5.1)</div>
+        <div class="reflect-q">Какие у меня ценности, в разных сферах? (см. список сфер на странице 5.2)</div>
         <textarea id="r52_values" placeholder="Пишите здесь о сферах, которые для вас важны..."></textarea>
       </div>
 
@@ -422,10 +445,10 @@
     </div>
   </section>
 
-  <!-- 5.3 -->
-  <section id="s5-3">
+  <!-- 5.4 -->
+  <section id="s5-4">
     <div class="section-head">
-      <span class="section-num">5.3</span>
+      <span class="section-num">5.4</span>
       <h2>Лист учёта — Преодоление трудных моментов</h2>
     </div>
     <div class="card">
@@ -453,10 +476,10 @@
     </div>
   </section>
 
-  <!-- 5.4 -->
-  <section id="s5-4">
+  <!-- 5.5 -->
+  <section id="s5-5">
     <div class="section-head">
-      <span class="section-num">5.4</span>
+      <span class="section-num">5.5</span>
       <h2>Лист учёта ежедневной практики</h2>
     </div>
     <div class="card">
@@ -503,7 +526,7 @@
       .replaceAll('"','&quot;');
   }
 
-  // ---------- 5.2 personal exploration ----------
+  // ---------- 5.3 personal exploration ----------
   (function(){
     const STORAGE_KEY = 'mbrp_session5_exploration_ru_v1';
     const statusEl = document.getElementById('saveStatusText52');
@@ -545,7 +568,7 @@
     });
   })();
 
-  // ---------- 5.3 challenging moments log ----------
+  // ---------- 5.4 challenging moments log ----------
   (function(){
     const STORAGE_KEY = 'mbrp_session5_moments_ru_v1';
     const ROWS = 5;
@@ -609,7 +632,7 @@
     }
   })();
 
-  // ---------- 5.4 daily practice log ----------
+  // ---------- 5.5 daily practice log ----------
   (function(){
     const STORAGE_KEY = 'mbrp_session5_dailylog_ru_v1';
     const ROWS = 7;

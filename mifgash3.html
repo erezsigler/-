@@ -324,7 +324,16 @@
     font-style:italic;
   }
 
-  /* example block on 3.2 */
+
+  .practice-steps{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:14px;}
+  .practice-steps li{display:grid;grid-template-columns:32px 1fr;gap:12px;}
+  .practice-steps .pnum{width:32px;height:32px;border-radius:8px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0;}
+  .practice-steps .ptitle{font-weight:700;color:var(--navy);margin-bottom:3px;}
+  .practice-steps .pdesc{color:var(--ink-soft);font-size:14.5px;}
+  .accept-box{margin-top:18px;background:var(--sage-light);border-radius:10px;padding:16px 18px;}
+  .accept-box h3{margin:0 0 6px;font-size:16px;color:var(--navy);}
+  .accept-box p{margin:0;}
+  /* example block on 3.3 */
   .example-block{
     margin-top:22px;
     border-radius:10px;
@@ -347,7 +356,7 @@
   .example-block .ex-steps li{ margin-bottom:7px; font-size:14px; }
   .example-block .ex-steps b{ color:var(--navy); }
 
-  /* daily log table (3.4) */
+  /* daily log table (3.5) */
   .log-table-scroll{overflow-x:auto;border-radius:10px;border:1px solid var(--line);}
   table.log{
     width:100%;
@@ -455,7 +464,7 @@
     <a href="index.html" class="back-link">‹ חזרה לתוכנית המפגשים</a>
     <span class="eyebrow">מניעת הישנות מבוססת מיינדפולנס — חוברת משתתף</span>
     <h1 class="title">מפגש 3: מתגובתיות אימפולסיבית להיענות מודעת</h1>
-    <span class="subtitle">דפים 3.1–3.4 · בית האורחים, מרחב הערנות, תרגול תגובתיות מול היענות, וגיליון מעקב</span>
+    <span class="subtitle">דפים 3.1–3.5 · נושא המפגש, בית האורחים, מרחב הערנות, תרגול תגובתיות מול היענות, וגיליון מעקב</span>
   </div>
 </header>
 
@@ -465,6 +474,28 @@
   <section id="s3-1">
     <div class="section-head">
       <span class="section-num">3.1</span>
+      <h2>נושא מפגש 3 ותרגול יומי</h2>
+    </div>
+    <div class="card">
+      <div class="topic-text">
+        <p><strong>נושא:</strong> רבות מהתגובות שלנו קורות באופן אוטומטי, עוד לפני ששמנו לב. כיוון שהנשימה תמיד מתרחשת ברגע הזה, עצירה ותשומת לב לנשימה יכולות להחזיר אותנו אל הרגע ואל הגוף. כשאנחנו נוכחים יותר, אנחנו פחות תגובתיים, ויכולים לבחור ממקום יציב וברור יותר. במפגש זה נכיר את מרחב הערנות, תרגול קצר שמביא את איכות התרגול הפורמלי אל המצבים היומיומיים.</p>
+      </div>
+      <div class="accept-box">
+        <h3>קבלה</h3>
+        <p>לא תמיד קל לקבל את מה שעולה. אין לנו שליטה על הרבה ממה שקורה לנו: רגשות שעולים, המצב בעבודה או במשפחה, התגובות של אנשים סביבנו. כשאנחנו נאבקים בזה, אנחנו נוטים להרגיש תסכול, כעס או ייאוש, ואלה יכולים להיות טריגרים לשימוש. קבלה איננה פסיביות. היא הסכמה לתת למה שכבר קיים להיות, בלי מאבק. לעיתים קרובות זה הצעד הראשון, והפעיל, לקראת שינוי. כך גם בקבלה עצמית: שינוי אמיתי מתחיל לרוב בקבלה של עצמנו כפי שאנחנו.</p>
+      </div>
+      <ol class="practice-steps">
+        <li><span class="pnum">1</span><div><div class="ptitle">מדיטציית ישיבה</div><div class="pdesc">תרגלו עם ההקלטה מדי יום, ותעדו בגיליון המעקב (דף 3.5).</div></div></li>
+        <li><span class="pnum">2</span><div><div class="ptitle">מרחב ערנות</div><div class="pdesc">תרגלו בזמנים קבועים במהלך היום, וגם במצבים מאתגרים.</div></div></li>
+        <li><span class="pnum">3</span><div><div class="ptitle">דף העבודה "מרחב ערנות"</div><div class="pdesc">מלאו את דף 3.4.</div></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 3.2 -->
+  <section id="s3-2">
+    <div class="section-head">
+      <span class="section-num">3.2</span>
       <h2>בית האורחים</h2>
     </div>
     <div class="card">
@@ -518,10 +549,10 @@
     </div>
   </section>
 
-  <!-- 3.2 -->
-  <section id="s3-2">
+  <!-- 3.3 -->
+  <section id="s3-3">
     <div class="section-head">
-      <span class="section-num">3.2</span>
+      <span class="section-num">3.3</span>
       <h2>מרחב ערנות</h2>
     </div>
     <div class="card">
@@ -573,10 +604,10 @@
     </div>
   </section>
 
-  <!-- 3.3 -->
-  <section id="s3-3">
+  <!-- 3.4 -->
+  <section id="s3-4">
     <div class="section-head">
-      <span class="section-num">3.3</span>
+      <span class="section-num">3.4</span>
       <h2>דף עבודה — מרחב ערנות</h2>
     </div>
     <div class="card">
@@ -594,10 +625,10 @@
     </div>
   </section>
 
-  <!-- 3.4 -->
-  <section id="s3-4">
+  <!-- 3.5 -->
+  <section id="s3-5">
     <div class="section-head">
-      <span class="section-num">3.4</span>
+      <span class="section-num">3.5</span>
       <h2>גיליון מעקב תרגול יומי</h2>
     </div>
     <div class="card">
@@ -644,7 +675,7 @@
       .replaceAll('"','&quot;');
   }
 
-  // ---------- 3.3 worksheet: auto vs skillful, split sub-fields ----------
+  // ---------- 3.4 worksheet: auto vs skillful, split sub-fields ----------
   (function(){
     const STORAGE_KEY = 'mbrp_session3_scenarios_v2';
     const SCENARIOS = 2;
@@ -750,7 +781,7 @@
     }
   })();
 
-  // ---------- 3.4 daily practice log ----------
+  // ---------- 3.5 daily practice log ----------
   (function(){
     const STORAGE_KEY = 'mbrp_session3_dailylog_v1';
     const ROWS = 7;

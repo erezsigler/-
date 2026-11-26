@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ערכת פתיחה למצטרפים חדשים | מניעת הישנות מבוססת מיינדפולנס</title>
+<style>
+  :root{
+    --navy:#1E3A52;
+    --navy-deep:#16293b;
+    --sage:#6E8F72;
+    --sage-light:#E7EEE6;
+    --sage-soft:#F1F5F0;
+    --sand:#F3EEE4;
+    --paper:#FAF8F3;
+    --paper-card:#FFFFFF;
+    --ink:#2B2B27;
+    --ink-soft:#57544c;
+    --line:#E6E0D4;
+    --saved:#4C7A52;
+    --r-lg:18px;
+    --r-md:12px;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Segoe UI", Assistant, Arial, Helvetica, sans-serif;
+    line-height:1.7;
+    font-size:16px;
+    padding-bottom:60px;
+  }
+  .wrap{max-width:820px;margin:0 auto;padding:0 20px;}
+
+  /* ---------- header ---------- */
+  header.masthead{
+    background:linear-gradient(135deg,var(--navy) 0%,var(--navy-deep) 100%);
+    color:#fff;
+    padding:36px 0 34px;
+    margin-bottom:40px;
+    border-radius:0 0 28px 28px;
+  }
+  header.masthead .wrap{display:flex;flex-direction:column;gap:6px;}
+  .back-link{color:#CFE0D5;font-size:13.5px;text-decoration:none;margin-bottom:6px;width:fit-content;}
+  .back-link:hover{text-decoration:underline;}
+  .eyebrow{font-size:13px;color:#BFD1C6;font-weight:600;}
+  h1.title{margin:2px 0 0;font-size:27px;font-weight:700;line-height:1.35;}
+  .subtitle{color:#CFE0D5;font-size:15px;margin-top:2px;}
+
+  /* ---------- sections ---------- */
+  section{margin-bottom:44px;}
+  .section-head{display:flex;align-items:center;gap:14px;margin-bottom:16px;}
+  .icon{
+    width:46px;height:46px;flex-shrink:0;
+    border-radius:50%;
+    background:var(--sage-light);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .icon svg{width:24px;height:24px;stroke:var(--navy);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+  .section-head .kicker{display:block;font-size:13px;font-weight:600;color:var(--sage);}
+  .section-head h2{margin:0;font-size:21px;color:var(--navy);font-weight:700;line-height:1.3;}
+
+  .card{
+    background:var(--paper-card);
+    border:1px solid var(--line);
+    border-radius:var(--r-lg);
+    padding:24px 26px;
+  }
+  .card + .card{margin-top:14px;}
+  p{margin:0 0 12px;}
+  p:last-child{margin-bottom:0;}
+  .lead{font-size:17px;}
+  .soft{color:var(--ink-soft);}
+  .sub-title{font-weight:700;color:var(--navy);margin:0 0 10px;font-size:16px;}
+
+  /* ---------- welcome ---------- */
+  .welcome{
+    background:var(--sage-soft);
+    border:none;
+  }
+  .welcome .lead{font-weight:600;color:var(--navy);}
+
+  /* ---------- definition ---------- */
+  .definition{
+    text-align:center;
+    padding:18px 16px;
+    border-radius:var(--r-md);
+    background:var(--sand);
+    margin-bottom:22px;
+  }
+  .definition .word{font-weight:700;color:var(--navy);font-size:18px;display:block;margin-bottom:8px;}
+  .definition p{margin:0 0 10px;}
+  .definition .soft{font-size:14.5px;}
+  .welcome a{color:var(--navy);}
+
+  /* ---------- two paths diagram ---------- */
+  .paths{display:flex;flex-direction:column;gap:14px;margin-bottom:10px;}
+  .path{
+    border-radius:var(--r-md);
+    padding:14px 16px;
+  }
+  .path.auto{background:#F5F2EC;}
+  .path.aware{background:var(--sage-light);}
+  .path-label{font-size:13.5px;font-weight:700;margin-bottom:10px;display:block;}
+  .path.auto .path-label{color:var(--ink-soft);}
+  .path.aware .path-label{color:var(--saved);}
+  .flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px;}
+  .flow li{display:flex;align-items:center;gap:8px;}
+  .flow .step{
+    background:#fff;
+    white-space:normal;
+    border-radius:999px;
+    padding:6px 14px;
+    font-size:14.5px;
+    font-weight:600;
+    color:var(--ink);
+    border:1px solid var(--line);
+  }
+  .path.aware .step.key{background:var(--sage);color:#fff;border-color:var(--sage);}
+  .path.auto .step.end{background:#ECE6DA;}
+  .flow .arr{color:var(--ink-soft);font-size:15px;}
+  .flow li:last-child .arr{display:none;}
+  .caption{
+    text-align:center;color:var(--navy);font-weight:600;
+    margin:16px 0 22px;font-size:15.5px;
+  }
+
+  .benefits{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .benefits li{
+    display:flex;gap:10px;align-items:flex-start;
+    background:var(--paper);border-radius:var(--r-md);padding:12px 14px;font-size:15px;
+  }
+  .benefits li::before{
+    content:"";flex-shrink:0;width:9px;height:9px;border-radius:50%;
+    background:var(--sage);margin-top:9px;
+  }
+  .research{font-size:13.5px;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:12px;}
+
+  /* ---------- timeline ---------- */
+  .duration{
+    display:inline-block;background:var(--sage-light);color:var(--navy);
+    border-radius:999px;padding:4px 14px;font-size:14px;font-weight:700;margin-bottom:16px;
+  }
+  .timeline{list-style:none;margin:0;padding:0;position:relative;}
+  .timeline li{position:relative;padding-inline-start:44px;padding-bottom:18px;}
+  .timeline li:last-child{padding-bottom:0;}
+  .timeline li::before{
+    content:"";position:absolute;inset-inline-start:14px;top:30px;bottom:-2px;
+    width:2px;background:var(--sage-light);
+  }
+  .timeline li:last-child::before{display:none;}
+  .timeline .dot{
+    position:absolute;inset-inline-start:0;top:0;
+    width:30px;height:30px;border-radius:50%;
+    background:var(--navy);color:#fff;font-weight:700;font-size:14px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .timeline .t-title{font-weight:700;color:var(--navy);line-height:30px;}
+  .timeline .t-desc{color:var(--ink-soft);font-size:14.5px;}
+
+  .expect{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;}
+  .expect li{display:flex;gap:12px;align-items:flex-start;}
+  .expect svg{width:20px;height:20px;flex-shrink:0;margin-top:3px;stroke:var(--sage);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+  .rules{
+    margin-top:18px;background:var(--sand);border-radius:var(--r-md);padding:16px 18px;
+  }
+  .rules .sub-title{margin-bottom:8px;}
+  .rules ul{margin:0;padding-inline-start:20px;}
+  .rules li{margin-bottom:6px;}
+  .rules li:last-child{margin-bottom:0;}
+
+  /* ---------- ERANUT card ---------- */
+  .eranut{
+    border:2px solid var(--sage);
+    border-radius:var(--r-lg);
+    padding:22px 24px;
+    background:#fff;
+  }
+  .eranut .intro{margin-bottom:16px;}
+  .eranut ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;}
+  .eranut li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;}
+  .eranut .letter{
+    width:44px;height:44px;border-radius:50%;
+    background:var(--navy);color:#fff;font-weight:700;font-size:20px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .eranut li:last-child .letter{background:var(--sage);}
+  .eranut .e-title{font-weight:700;color:var(--navy);}
+  .eranut .e-desc{color:var(--ink-soft);font-size:14.5px;}
+  .cut-note{font-size:12.5px;color:var(--ink-soft);text-align:center;margin-top:10px;}
+
+  /* ---------- practice ---------- */
+  .kinds{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 22px;}
+  .kind{background:var(--paper);border-radius:var(--r-md);padding:16px;}
+  .kind .k-title{font-weight:700;color:var(--navy);margin-bottom:4px;}
+  .kind .k-desc{font-size:14.5px;color:var(--ink-soft);}
+
+  .fill{
+    background:var(--sage-soft);border-radius:var(--r-md);padding:18px;
+    display:flex;flex-direction:column;gap:12px;margin-bottom:18px;
+  }
+  .fill label{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-weight:600;color:var(--navy);}
+  .fill input[type=text], .chips input[type=text]{
+    flex:1;min-width:160px;
+    font:inherit;font-weight:400;color:var(--ink);
+    border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:#fff;
+  }
+  .fill input:focus, .chips input:focus{outline:2px solid var(--sage);outline-offset:1px;}
+
+  .recordings{
+    border:1.5px dashed var(--line);border-radius:var(--r-md);
+    padding:14px 16px;color:var(--ink-soft);font-size:14.5px;margin-bottom:22px;
+  }
+  .recordings .sub-title{margin-bottom:4px;}
+
+  .chips{display:flex;flex-wrap:wrap;gap:8px;}
+  .chip{
+    font:inherit;font-size:14.5px;cursor:pointer;
+    border:1px solid var(--line);background:#fff;color:var(--ink);
+    border-radius:999px;padding:7px 16px;
+  }
+  .chip[aria-pressed="true"]{background:var(--sage);border-color:var(--sage);color:#fff;}
+  .chips .other{display:flex;align-items:center;gap:8px;flex:1;min-width:220px;}
+
+  .save-status{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--saved);margin-top:14px;}
+  .save-status .dot{width:8px;height:8px;border-radius:50%;background:var(--saved);}
+
+  /* ---------- normal cards ---------- */
+  .normal{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  .n-card{background:var(--paper-card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px 20px;}
+  .n-card .quote{font-weight:700;color:var(--navy);margin-bottom:6px;}
+  .n-card .answer{font-size:14.5px;color:var(--ink-soft);}
+
+  /* ---------- toolbar / footer ---------- */
+  .toolbar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:8px;}
+  button.primary, button.secondary{
+    font:inherit;font-size:15px;cursor:pointer;border-radius:999px;padding:10px 22px;
+  }
+  button.primary{background:var(--navy);color:#fff;border:1px solid var(--navy);}
+  button.secondary{background:#fff;color:var(--navy);border:1px solid var(--line);}
+  footer{margin-top:40px;font-size:12.5px;color:var(--ink-soft);text-align:center;line-height:1.6;}
+
+  @media (max-width:640px){
+    .benefits, .normal{grid-template-columns:1fr;}
+    .kinds{grid-template-columns:1fr;}
+    .card{padding:20px 18px;}
+    h1.title{font-size:23px;}
+  }
+
+  @media print{
+    @page{size:A4;margin:14mm;}
+    body{background:#fff;font-size:13px;padding:0;}
+    header.masthead{background:none;color:var(--navy);border-radius:0;padding:0 0 10px;margin-bottom:18px;border-bottom:2px solid var(--sage);}
+    .eyebrow,.subtitle{color:var(--ink-soft);}
+    .back-link,.toolbar,.save-status{display:none !important;}
+    section{margin-bottom:18px;}
+    .card{padding:14px 16px;}
+    .definition{margin-bottom:12px;padding:10px;}
+    .card,.n-card,.eranut{break-inside:avoid;}
+    .section-head{break-after:avoid;margin-bottom:8px;}
+    #s-eranut,#s-normal{break-inside:avoid;}
+    .n-card{padding:10px 14px;}
+    .normal{gap:8px;}
+    .eranut{padding:14px 18px;}
+    .eranut ol{gap:8px;}
+    .timeline li{padding-bottom:10px;}
+    .chip{border-color:#999;}
+    .chip[aria-pressed="true"]{background:#fff;color:var(--ink);border:2px solid var(--ink);font-weight:700;}
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <a href="index.html" class="back-link">‹ חזרה לתוכנית המפגשים</a>
+    <span class="eyebrow">מניעת הישנות מבוססת מיינדפולנס — חוברת משתתף</span>
+    <h1 class="title">ערכת פתיחה למצטרפים חדשים</h1>
+    <span class="subtitle">מה שצריך לדעת כדי להרגיש בבית כבר מהמפגש הראשון</span>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ===== ברוכים הבאים ===== -->
+  <section id="s-welcome">
+    <div class="card welcome">
+      <p class="lead">ברוכים הבאים לקבוצת מניעת הישנות מבוססת מיינדפולנס.</p>
+      <p>הקבוצה פתוחה למתרגלים חדשים וותיקים בכל מפגש. כל מפגש עומד בפני עצמו, כך שלא פספסתם חומר ואין מה להשלים. בכל מפגש נתרגל יחד מיינדפולנס, ונשוחח על התירגול והקשר למניעת הישנות.</p>
+      <p class="soft">בכל שאלה או בירור בנוגע לתירגול או לפרטים הטכניים אפשר ליצור קשר עם מנחה הקבוצה, ארז סיגלר, במייל <a href="mailto:erez.s3@meuhedet.co.il" dir="ltr">erez.s3@meuhedet.co.il</a></p>
+    </div>
+  </section>
+
+  <!-- ===== 1 מיינדפולנס והחלמה ===== -->
+  <section id="s-mindfulness">
+    <div class="section-head">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 21c-4-2.5-7-6-7-10a7 7 0 0 1 14 0c0 4-3 7.5-7 10z"/><path d="M12 8v6"/><path d="M9 11h6"/></svg>
+      </span>
+      <div><span class="kicker">1</span><h2>מיינדפולנס והחלמה</h2></div>
+    </div>
+    <div class="card">
+      <div class="definition">
+        <span class="word">מה זה מיינדפולנס?</span>
+        <p>תשומת לב לחוויה הסובייקטיבית, כפי שהיא נפרשת בפנינו מרגע לרגע.<br>
+        <span class="soft">(כלומר, מה אנו רואים, שומעים ומריחים, מה אנו חשים בגופינו, איזה מחשבות עולות לנו, איזה רגשות.)</span></p>
+        <p>עם איכות פתוחה, סקרנית, שאינה שיפוטית ואינה ביקורתית. מיינדפולנס זה איכות של חמלה ורכות בחקירה של עצמנו ותודעתנו, והתירגולים שעוזרים לנו ליישם זאת.</p>
+      </div>
+
+      <div class="paths" role="figure" aria-label="שני מסלולים: טייס אוטומטי לעומת מודעות">
+        <div class="path auto">
+          <span class="path-label">טייס אוטומטי</span>
+          <ol class="flow">
+            <li><span class="step">טריגר</span><span class="arr">←</span></li>
+            <li><span class="step">חוויה סובייקטיבית (רגש, תחושה, מחשבה)</span><span class="arr">←</span></li>
+            <li><span class="step">דחף</span><span class="arr">←</span></li>
+            <li><span class="step">תגובתיות אוטומטית</span><span class="arr">←</span></li>
+            <li><span class="step end">שימוש</span><span class="arr">←</span></li>
+          </ol>
+        </div>
+        <div class="path aware">
+          <span class="path-label">מודעות</span>
+          <ol class="flow">
+            <li><span class="step">טריגר</span><span class="arr">←</span></li>
+            <li><span class="step">חוויה סובייקטיבית (רגש, תחושה, מחשבה)</span><span class="arr">←</span></li>
+            <li><span class="step">דחף</span><span class="arr">←</span></li>
+            <li><span class="step key">עצירה ושימת לב</span><span class="arr">←</span></li>
+            <li><span class="step key">היענות מודעת</span><span class="arr">←</span></li>
+          </ol>
+        </div>
+      </div>
+      <p class="caption">הדחף לא נעלם, אבל נפתח רווח קטן שבו אפשר לבחור.</p>
+
+      <p class="sub-title">מה התוכנית יכולה לתת לכם</p>
+      <ul class="benefits">
+        <li>לזהות טריגרים מוקדם יותר</li>
+        <li>לבחור תגובה במקום להגיב אוטומטית</li>
+        <li>לפגוש רגשות קשים בדרכים בריאות</li>
+        <li>יחס מיטיב יותר כלפי עצמכם</li>
+        <li>הגברת שביעות רצון ממערכות יחסים</li>
+        <li>הגברת התנהגויות מותאמות לערכים האישיים שלכם</li>
+      </ul>
+      <p class="research">מחקרים מראים שתרגול מיינדפולנס מפחית דחפים לשימוש ואת הסיכוי להישנות (Bowen et al., 2014).</p>
+    </div>
+  </section>
+
+  <!-- ===== 2 איך נראה מפגש ===== -->
+  <section id="s-session">
+    <div class="section-head">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+      </span>
+      <div><span class="kicker">2</span><h2>איך נראה מפגש</h2></div>
+    </div>
+    <div class="card">
+      <span class="duration">מפגש מקוון של כ-75 דקות</span>
+      <ol class="timeline">
+        <li><span class="dot">1</span><div class="t-title">פתיחה ונושא המפגש</div></li>
+        <li><span class="dot">2</span><div class="t-title">צ'ק-אין מודע</div><div class="t-desc">תרגיל קצר שפותח כל מפגש: עוצרים ובודקים מה קורה בגוף, ברגשות ובמחשבות.</div></li>
+        <li><span class="dot">3</span><div class="t-title">תרגיל הנושא</div></li>
+        <li><span class="dot">4</span><div class="t-title">שיחה על מה שעלה</div></li>
+        <li><span class="dot">5</span><div class="t-title">סיכום</div></li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <p class="sub-title">מה מצופה מכם</p>
+      <ul class="expect">
+        <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>לא צריך ידע קודם. אין תרגול "נכון" או "לא נכון".</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>שיתוף הוא רשות, ואפשר גם רק להקשיב.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>מה שנאמר בקבוצה נשאר בקבוצה.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>אחרי מעידה חשוב לבוא, דווקא אז.</span></li>
+      </ul>
+      <div class="rules">
+        <p class="sub-title">כללי הקבוצה</p>
+        <ul>
+          <li>אנא אל תגיעו למפגש לאחר שימוש.</li>
+          <li>בכל שבוע יישלח מייל לפני המפגש. נבקש לענות אם אתם מגיעים, וגם אם צפוי איחור.</li>
+          <li>אפשר להצטרף עד 10 דקות מתחילת המפגש.</li>
+          <li>המפגשים מקוונים: נא להתחבר בהופעה מכובדת, ממקום פרטי ללא הפרעות, ועם חיבור יציב.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3 מרחב ערנות ===== -->
+  <section id="s-eranut">
+    <div class="section-head">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M4 12h3"/><path d="M17 12h3"/><path d="M7 12a5 5 0 0 1 10 0"/><path d="M7 12a5 5 0 0 0 10 0"/></svg>
+      </span>
+      <div><span class="kicker">3</span><h2>כלי אחד הביתה: מרחב ערנות</h2></div>
+    </div>
+    <div class="eranut">
+      <p class="intro">תרגיל קצר שאפשר לעשות כמעט בכל מקום ובכל זמן: במצב מלחיץ, מול דחף, או סתם באמצע היום.</p>
+      <ol>
+        <li><span class="letter">ע</span><div><div class="e-title">עצור</div><div class="e-desc">עצרו לרגע והסיטו את הקשב אל החוויה הפנימית. זהו הצעד הראשון ביציאה מהטייס האוטומטי.</div></div></li>
+        <li><span class="letter">ר</span><div><div class="e-title">ראה בבהירות</div><div class="e-desc">שימו לב לתחושות בגוף, לרגשות ולמחשבות שיש לכם כרגע.</div></div></li>
+        <li><span class="letter">נ</span><div><div class="e-title">נשימה</div><div class="e-desc">אספו את הקשב והביאו אותו אל תחושת הנשימה.</div></div></li>
+        <li><span class="letter">ו</span><div><div class="e-title">והרחבה</div><div class="e-desc">הרחיבו את המודעות שוב לגוף כולו, למחשבות ולרגשות, בעדינות ומתוך קבלה.</div></div></li>
+        <li><span class="letter">ת</span><div><div class="e-title">תגובה מיומנת</div><div class="e-desc">הגיבו במודעות למה שנדרש באמת, ולאיך שתוכלו לטפל בעצמכם בצורה הטובה ביותר.</div></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== 4 התרגול שלי ===== -->
+  <section id="s-practice">
+    <div class="section-head">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 20V11"/><path d="M12 11c0-3.5 2.5-6 6-6 0 3.5-2.5 6-6 6z"/><path d="M12 14c0-3-2-5-5-5 0 3 2 5 5 5z"/><path d="M8 20h8"/></svg>
+      </span>
+      <div><span class="kicker">4</span><h2>התרגול שלי</h2></div>
+    </div>
+    <div class="card">
+      <p class="lead">מיינדפולנס היא מיומנות, וכמו שריר היא מתחזקת בתרגול. כמה דקות ביום יכולות להביא פירות מתוקים.</p>
+
+      <div class="kinds">
+        <div class="kind"><div class="k-title">תרגול מתוכנן</div><div class="k-desc">האזנה לתרגיל מודרך של 5 עד 15 דקות, ברוב ימי השבוע.</div></div>
+        <div class="kind"><div class="k-title">רגע מודע</div><div class="k-desc">עצירה יזומה לרגע במהלך היום, להביא תשומת לב פנימה ולשאול: "מה שלומי עכשיו?"</div></div>
+        <div class="kind"><div class="k-title">פעילות מודעת</div><div class="k-desc">אוכל, מקלחת, הליכה או כלים, עם הניסיון לצאת מטייס אוטומטי ועם תשומת לב לחושים ולרגע הנוכחי.</div></div>
+      </div>
+
+      <p class="sub-title">ההתחייבות הקטנה שלי</p>
+      <div class="fill">
+        <label>אתרגל בשעה <input type="text" data-key="time" placeholder="לדוגמה: בבוקר, לפני הקפה"></label>
+        <label>עם ההקלטה <input type="text" data-key="recording" placeholder="שם ההקלטה"></label>
+      </div>
+
+      <!-- TODO: רשימת הקלטות מודרכות בעברית וברוסית, תתקבל מארז -->
+      <div class="recordings">
+        <p class="sub-title">הקלטות מודרכות</p>
+        רשימת ההקלטות תתווסף כאן בקרוב. עד אז אפשר לשאול את המנחה.
+      </div>
+
+      <p class="sub-title">למה זה חשוב לי</p>
+      <div class="chips" id="chips">
+        <button type="button" class="chip" data-chip="recovery" aria-pressed="false">לתמוך בתהליך ההחלמה שלי</button>
+        <button type="button" class="chip" data-chip="stress" aria-pressed="false">להתמודד טוב יותר עם רגשות קשים</button>
+        <button type="button" class="chip" data-chip="coping" aria-pressed="false">ללמוד דרכי התמודדות חדשות</button>
+        <button type="button" class="chip" data-chip="mental" aria-pressed="false">לשפר את הבריאות הנפשית שלי</button>
+        <button type="button" class="chip" data-chip="new" aria-pressed="false">לנסות משהו חדש</button>
+        <button type="button" class="chip" data-chip="relations" aria-pressed="false">לשפר את התגובות שלי בתוך מערכות יחסים שחשובות לי</button>
+        <span class="other"><span>אחר:</span><input type="text" data-key="other" placeholder="במילים שלי"></span>
+      </div>
+      <span class="save-status"><span class="dot"></span><span id="saveStatusText">המילוי נשמר בדפדפן שלכם בלבד, ולא נשלח לשום מקום</span></span>
+    </div>
+  </section>
+
+  <!-- ===== 5 זה נורמלי אם ===== -->
+  <section id="s-normal">
+    <div class="section-head">
+      <span class="icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M3 14c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg>
+      </span>
+      <div><span class="kicker">5</span><h2>זה נורמלי אם…</h2></div>
+    </div>
+    <div class="normal">
+      <div class="n-card"><div class="quote">"המחשבות לא מפסיקות לנדוד."</div><div class="answer">זה מה שהמחשבה עושה. כששמים לב שהיא נדדה, חוזרים בעדינות.</div></div>
+      <div class="n-card"><div class="quote">"אני לא מצליח/ה לשבת בשקט."</div><div class="answer">אפשר לחקור בסקרנות איך זה מרגיש, או לתרגל בתנועה.</div></div>
+      <div class="n-card"><div class="quote">"אני נרדם/ת."</div><div class="answer">זה בסדר. נסו לשבת זקוף, או לתרגל בעיניים חצי פקוחות.</div></div>
+      <div class="n-card"><div class="quote">"אני לא עושה את זה נכון."</div><div class="answer">אין נכון ולא נכון. מתרגלים ורואים מה עולה.</div></div>
+      <div class="n-card"><div class="quote">"אני לא מרגיש/ה יותר טוב."</div><div class="answer">המטרה היא לא להרגיש אחרת, אלא לפגוש את מה שיש.</div></div>
+      <div class="n-card"><div class="quote">"שכחתי לתרגל."</div><div class="answer">זה קורה לכולם. אפשר לחזור בכל רגע, ותזכורת בטלפון עוזרת.</div></div>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <button class="primary" id="printBtn" type="button">הדפסה / שמירה כ-PDF</button>
+    <button class="secondary" id="clearBtn" type="button">נקה מילוי</button>
+  </div>
+
+  <footer>
+    מבוסס על:<br>
+    <span dir="ltr">Roos, Stein, Kirouac, Bowen &amp; Witkiewitz (2021). A Clinician's Guide to MBRP Rolling Admission.</span><br>
+    <span dir="ltr">Bowen, Chawla, Grow &amp; Marlatt (2021). Mindfulness-Based Relapse Prevention for Addictive Behaviors, Second Edition. Guilford Press.</span>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  const STORAGE_KEY = 'mbrp_chadash_v1';
+  const statusText = document.getElementById('saveStatusText');
+  const inputs = document.querySelectorAll('input[data-key]');
+  const chips = document.querySelectorAll('.chip');
+
+  function load(){
+    try{ return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {}; }catch(e){ return {}; }
+  }
+  let data = load();
+  data.chips = data.chips || {};
+
+  function save(){
+    try{
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      statusText.textContent = 'נשמר ✓ ' + new Date().toLocaleTimeString('he-IL',{hour:'2-digit',minute:'2-digit'});
+    }catch(e){
+      statusText.textContent = 'שמירה מקומית לא זמינה בדפדפן זה';
+    }
+  }
+
+  function render(){
+    inputs.forEach(el => { el.value = data[el.dataset.key] || ''; });
+    chips.forEach(c => c.setAttribute('aria-pressed', data.chips[c.dataset.chip] ? 'true' : 'false'));
+  }
+
+  let t = null;
+  inputs.forEach(el => el.addEventListener('input', () => {
+    data[el.dataset.key] = el.value;
+    statusText.textContent = 'שומר...';
+    clearTimeout(t); t = setTimeout(save, 400);
+  }));
+  chips.forEach(c => c.addEventListener('click', () => {
+    const on = c.getAttribute('aria-pressed') !== 'true';
+    c.setAttribute('aria-pressed', on ? 'true' : 'false');
+    data.chips[c.dataset.chip] = on;
+    save();
+  }));
+
+  document.getElementById('printBtn').addEventListener('click', () => window.print());
+  document.getElementById('clearBtn').addEventListener('click', () => {
+    if(confirm('לנקות את כל המילוי? הפעולה לא ניתנת לביטול.')){
+      data = {chips:{}}; save(); render();
+    }
+  });
+
+  render();
+})();
+</script>
+
+</body>
+</html>

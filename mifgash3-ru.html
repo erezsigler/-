@@ -441,6 +441,14 @@
     .card{padding:16px;}
     .log-intro{flex-direction:column;align-items:flex-start;}
   }
+  .practice-steps{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:14px;}
+  .practice-steps li{display:grid;grid-template-columns:32px 1fr;gap:12px;}
+  .practice-steps .pnum{width:32px;height:32px;border-radius:8px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex-shrink:0;}
+  .practice-steps .ptitle{font-weight:700;color:var(--navy);margin-bottom:3px;}
+  .practice-steps .pdesc{color:var(--ink-soft);font-size:14.5px;}
+  .accept-box{margin-top:18px;background:var(--sage-light);border-radius:10px;padding:16px 18px;}
+  .accept-box h3{margin:0 0 6px;font-size:16px;color:var(--navy);}
+  .accept-box p{margin:0;}
 </style>
 </head>
 <body>
@@ -450,7 +458,7 @@
     <a href="index-ru.html" class="back-link">‹ Назад к программе встреч</a>
     <span class="eyebrow">Профилактика рецидива на основе осознанности — Рабочая тетрадь участника</span>
     <h1 class="title">Встреча 3: От импульсивной реактивности к осознанному отклику</h1>
-    <span class="subtitle">Страницы 3.1–3.4 · Гостевой дом, Пространство осознанности, практика реактивности и отклика, лист учёта</span>
+    <span class="subtitle">Страницы 3.1–3.5 · Тема встречи, Гостевой дом, Пространство осознанности, практика реактивности и отклика, лист учёта</span>
   </div>
 </header>
 
@@ -460,6 +468,28 @@
   <section id="s3-1">
     <div class="section-head">
       <span class="section-num">3.1</span>
+      <h2>Тема встречи 3 и ежедневная практика</h2>
+    </div>
+    <div class="card">
+      <div class="topic-text">
+        <p><strong>Тема:</strong> Многие наши реакции происходят автоматически, ещё до того, как мы успеваем это заметить. Поскольку дыхание всегда происходит в настоящем моменте, остановка и внимание к дыханию могут вернуть нас в этот момент и в тело. Когда мы более присутствуем, мы менее реактивны и можем выбирать из более устойчивого и ясного состояния. На этой встрече мы познакомимся с Пространством осознанности — короткой практикой, которая переносит качество формальной практики в повседневные ситуации.</p>
+      </div>
+      <div class="accept-box">
+        <h3>Принятие</h3>
+        <p>Не всегда легко принять то, что возникает. Над многим из того, что с нами происходит, у нас нет контроля: над возникающими чувствами, над ситуацией на работе или в семье, над реакциями окружающих. Когда мы с этим боремся, мы склонны испытывать фрустрацию, гнев или отчаяние, а они могут стать триггерами к употреблению. Принятие — это не пассивность. Это согласие позволить тому, что уже есть, быть, без борьбы. Часто это первый, и активный, шаг к изменению. Так и с принятием себя: настоящее изменение обычно начинается с принятия себя такими, какие мы есть.</p>
+      </div>
+      <ol class="practice-steps">
+        <li><span class="pnum">1</span><div><div class="ptitle">Сидячая медитация</div><div class="pdesc">Практикуйте с записью каждый день и отмечайте в листе учёта (страница 3.5).</div></div></li>
+        <li><span class="pnum">2</span><div><div class="ptitle">Пространство осознанности</div><div class="pdesc">Практикуйте в определённое время в течение дня, а также в сложных ситуациях.</div></div></li>
+        <li><span class="pnum">3</span><div><div class="ptitle">Рабочий лист «Пространство осознанности»</div><div class="pdesc">Заполните страницу 3.4.</div></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 3.2 -->
+  <section id="s3-2">
+    <div class="section-head">
+      <span class="section-num">3.2</span>
       <h2>Гостевой дом</h2>
     </div>
     <div class="card">
@@ -511,10 +541,10 @@
     </div>
   </section>
 
-  <!-- 3.2 -->
-  <section id="s3-2">
+  <!-- 3.3 -->
+  <section id="s3-3">
     <div class="section-head">
-      <span class="section-num">3.2</span>
+      <span class="section-num">3.3</span>
       <h2>Пространство осознанности</h2>
     </div>
     <div class="card">
@@ -578,10 +608,10 @@
     </div>
   </section>
 
-  <!-- 3.3 -->
-  <section id="s3-3">
+  <!-- 3.4 -->
+  <section id="s3-4">
     <div class="section-head">
-      <span class="section-num">3.3</span>
+      <span class="section-num">3.4</span>
       <h2>Рабочий лист — Пространство осознанности</h2>
     </div>
     <div class="card">
@@ -599,10 +629,10 @@
     </div>
   </section>
 
-  <!-- 3.4 -->
-  <section id="s3-4">
+  <!-- 3.5 -->
+  <section id="s3-5">
     <div class="section-head">
-      <span class="section-num">3.4</span>
+      <span class="section-num">3.5</span>
       <h2>Лист учёта ежедневной практики</h2>
     </div>
     <div class="card">
@@ -649,7 +679,7 @@
       .replaceAll('"','&quot;');
   }
 
-  // ---------- 3.3 worksheet ----------
+  // ---------- 3.4 worksheet ----------
   (function(){
     const STORAGE_KEY = 'mbrp_session3_scenarios_ru_v2';
     const SCENARIOS = 2;
@@ -755,7 +785,7 @@
     }
   })();
 
-  // ---------- 3.4 daily practice log ----------
+  // ---------- 3.5 daily practice log ----------
   (function(){
     const STORAGE_KEY = 'mbrp_session3_dailylog_ru_v1';
     const ROWS = 7;
